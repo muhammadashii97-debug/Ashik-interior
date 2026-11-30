@@ -27,3 +27,8 @@ so keep reels short (12–15 s) and end soon after the reveal.
 Premium C rates: skip 59.4% (best so far; A 61.7%, launch 72%), share 0.3%, like 1.2%, save 0.4% (higher),
 repost 0.1%, comment 0.1%. Rates are lower than A because reach was ~3× wider (more strangers);
 absolute saves 5× higher. Cover/thumbnail = hook text over lit stairs.
+| Nov 20 | IN THE MAKING — Premium B (bedroom, "3 walls") | 515 (250 viewers; IG 359 + FB 156) | ? | 2 shares | 8 likes | 0 saves | 0 reposts | 0 | "DON'T WASTE 3 WALLS OF YOUR BEDROOM" over bare room |
+
+Notes (Nov 30): Premium B weakest of the three (IG 359 vs A 604, C 1,416). 1 follow (follow ask worked once).
+Likely causes: same "3 walls" hook pattern as A one week later (repetitive); bedroom still mid-build with no
+finished payoff; no clear before → after. Ranking so far: C (bare → lit transformation) > A > B.
