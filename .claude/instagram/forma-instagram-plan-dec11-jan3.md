@@ -1,9 +1,37 @@
 # Forma Studio · Instagram plan · Fri Dec 11 to Sun Jan 3
 
 Account: @forma_studio_7 · Website: formastudio.site · WhatsApp: +91 97873 67367
-Rhythm: **3 posts a week**. Friday = a real Forma home (LIVED IN). Saturday + Sunday = the DON'T BUY series.
-Time: **7:30 pm IST** every post (move it if Insights → Most active times shows a better hour).
-Rule for every caption: positive only. No extra charges, no "not included", no transport or lighting extras.
+
+- **Rhythm:**
+  - **Fri:** a real Forma home (LIVED IN).
+  - **Sat + Sun:** the DON'T BUY series.
+  - **Wed:** one extra DON'T BUY reel (added to reach 10K December views).
+- **Time:** **7:30 pm IST** every post.
+- **Rule for every caption:** positive only. No extra charges, no "not included", no transport or lighting extras.
+
+## December target: 10,000 views
+What the numbers say (Instagram insights, Nov 12 to Dec 10):
+
+| Reel | Posted | Views | Reach | Skip rate | Avg watch | Shares | Saves |
+|---|---|---|---|---|---|---|---|
+| First 3 walls | Nov 13 | 626 | 400 | 61% | 8.0 s | 5 | 1 |
+| Bedroom, 3 walls | Nov 20 | 362 | 247 | 68% | 5.5 s | 2 | 0 |
+| Lit arch, slow motion | Nov 27 | 1,431 | 1,182 | 60% | 5.3 s | 4 | 5 |
+
+- **Views come almost only on posting day:** 748 on Nov 13, 379 on Nov 20, 1,616 on Nov 27. Dec 1 to 10, with no new post, brought **29 views in total**.
+- **So December views = number of December posts × views per post.** The average so far is about **800 per reel** (best 1,431). You have 38 followers, and about 75% of views come from non-followers.
+- **The old plan falls short:** 9 posts in December × 800 = about 7,200 views.
+- **The new plan:** all 11 videos go out in December (the 8 DON'T BUY reels move up, with one extra post on Wednesdays), plus a recap carousel on Dec 30. 12 posts × 800 = about 9,600. The pushes below take that over 10,000.
+
+**The pushes (every post):**
+1. **Trending audio:** use trending audio at low volume on every DON'T BUY reel (they are silent). Pick a track with the ↗ arrow in the audio list.
+2. **Share it out:** share every reel to your **Story**, your **WhatsApp status** and 5 to 10 customer or friend chats within the first hour. Views from shared links count.
+3. **Collab invite:** on the 3 LIVED IN reels, invite the homeowner as a **Collaborator** (Tag people → Invite collaborator), if they agree. The reel then also shows to their followers.
+4. **Reply to every comment in the first hour.** Comments keep a reel in the feed longer.
+
+**Checkpoints (I'll pull the numbers):**
+- **Sun Dec 20 night:** December should be at about 5,500 views. If it's under 4,500, put a **₹500 boost** (Boost → Reach, Coimbatore + 15 km, ages 25 to 45, 3 days) on the best reel so far.
+- **Sun Dec 27 night:** if still under 8,500, boost the 2BHK reel the same way.
 
 ## Files (all checked on Dec 11)
 
@@ -30,17 +58,20 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 | 1 | **Fri Dec 11** | LIVED IN teaser | Forma-LivedIn-1-Teaser-Clicks.mp4 | frame: bed wall with "Lived In" title |
 | 2 | Sat Dec 12 | DON'T BUY 1/8 · Kitchen | Forma-Kitchen.mp4 | Cover-Kitchen.jpg |
 | 3 | Sun Dec 13 | DON'T BUY 2/8 · Wardrobe | Forma-Wardrobe.mp4 | Cover-Wardrobe.jpg |
-| 4 | Fri Dec 18 | LIVED IN · Kitchen | Forma-LivedIn-2-Kitchen.mp4 | frame: "DON'T LEAVE YOUR MIXER ON THE COUNTER." |
-| 5 | Sat Dec 19 | DON'T BUY 3/8 · TV unit | Forma-TV.mp4 | Cover-TV.jpg |
-| 6 | Sun Dec 20 | DON'T BUY 4/8 · Study | Forma-Study.mp4 | Cover-Study.jpg |
-| 7 | Fri Dec 25 | LIVED IN · Rest of the home | Forma-LivedIn-3-RestOfHome.mp4 | frame: "DON'T STOP AT THE KITCHEN. PLAN 4 MORE WALLS." |
-| 8 | Sat Dec 26 | DON'T BUY 5/8 · Crockery | Forma-Crockery.mp4 | Cover-Crockery.jpg |
-| 9 | Sun Dec 27 | DON'T BUY 6/8 · 2BHK | Forma-2BHK.mp4 | Cover-2BHK.jpg (F O / S T) |
-| – | Fri Jan 1 | New Year: Stories only (or a new work video if you have one) | | |
-| 10 | Sat Jan 2 | DON'T BUY 7/8 · 3BHK | Forma-3BHK.mp4 | Cover-3BHK.jpg (R M / U D) |
-| 11 | Sun Jan 3 | DON'T BUY 8/8 · Movers | Forma-Movers.mp4 | Cover-Movers.jpg (A ■ / I O) |
+| 4 | **Wed Dec 16** | DON'T BUY 3/8 · TV unit | Forma-TV.mp4 | Cover-TV.jpg |
+| 5 | Fri Dec 18 | LIVED IN · Kitchen | Forma-LivedIn-2-Kitchen.mp4 | frame: "DON'T LEAVE YOUR MIXER ON THE COUNTER." |
+| 6 | Sat Dec 19 | DON'T BUY 4/8 · Study | Forma-Study.mp4 | Cover-Study.jpg |
+| 7 | Sun Dec 20 | DON'T BUY 5/8 · Crockery | Forma-Crockery.mp4 | Cover-Crockery.jpg |
+| 8 | **Wed Dec 23** | DON'T BUY 6/8 · 2BHK | Forma-2BHK.mp4 | Cover-2BHK.jpg (F O / S T) |
+| 9 | Fri Dec 25 | LIVED IN · Rest of the home | Forma-LivedIn-3-RestOfHome.mp4 | frame: "DON'T STOP AT THE KITCHEN. PLAN 4 MORE WALLS." |
+| 10 | Sat Dec 26 | DON'T BUY 7/8 · 3BHK | Forma-3BHK.mp4 | Cover-3BHK.jpg (R M / U D) |
+| 11 | Sun Dec 27 | DON'T BUY 8/8 · Movers | Forma-Movers.mp4 | Cover-Movers.jpg (A ■ / I O) |
+| 12 | **Wed Dec 30** | Carousel: "All 8 prices in one post" | 8 covers at 4:5 (the marketing chat is making them) | first slide = Kitchen |
+| – | Fri Jan 1 | New Year: Story only | | |
+| – | Sat Jan 2 | Story: repost the best DON'T BUY reel of December | | |
+| – | Sun Jan 3 | Story: question sticker "Which room are you planning in 2027?" | | |
 
-**Sun Jan 3, after the Movers reel is live:**
+**Sun Dec 27, after the Movers reel is live:**
 1. Unpin the 3 old pinned posts (Website is live, Forma Studio is here, F logo).
 2. Pin **Movers first, then 3BHK, then 2BHK last**. The last one pinned shows on the left.
 3. The top row now reads **FORMA / STUDIO**. It stays there whatever you post later.
@@ -103,20 +134,7 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 - **Alt text:** Wardrobe design and price in Coimbatore, 6×7 ft wardrobe from ₹54,600, by Forma Studio.
 - **Story:** quiz sticker "Which one has the mirror pull-out?" 1 / 2 / 3 (answer: 3).
 
-### 4 · Fri Dec 18 · LIVED IN · Kitchen
-**Caption**
-> Nothing on the counter.
->
-> Appliances behind a rolling shutter, a tall pantry, a pull-out plate drawer, a built-in plate rack, a drawer for every utensil and loft storage up to the ceiling. Moisture-resistant cabinets, made for daily cooking.
->
-> A real Forma kitchen in Coimbatore. Follow for the rest of this home next Friday.
->
-> #modularkitchen #coimbatoreinteriors #formastudio
-
-- **Alt text:** Real modular kitchen in Coimbatore by Forma Studio with rolling shutter appliance unit, pantry, plate drawer and loft.
-- **Story:** "This or that?" sticker: Rolling shutter / Glass shutter.
-
-### 5 · Sat Dec 19 · DON'T BUY 3/8 · TV unit
+### 4 · Wed Dec 16 · DON'T BUY 3/8 · TV unit
 **Caption**
 > Your TV wall, three budgets.
 >
@@ -129,7 +147,20 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 - **Alt text:** TV unit design and price in Coimbatore, from ₹11,700, by Forma Studio.
 - **Story:** poll "Floating or on the floor?"
 
-### 6 · Sun Dec 20 · DON'T BUY 4/8 · Study
+### 5 · Fri Dec 18 · LIVED IN · Kitchen
+**Caption**
+> Nothing on the counter.
+>
+> Appliances behind a rolling shutter, a tall pantry, a pull-out plate drawer, a built-in plate rack, a drawer for every utensil and loft storage up to the ceiling. Moisture-resistant cabinets, made for daily cooking.
+>
+> A real Forma kitchen in Coimbatore. Follow for the rest of this home next Friday.
+>
+> #modularkitchen #coimbatoreinteriors #formastudio
+
+- **Alt text:** Real modular kitchen in Coimbatore by Forma Studio with rolling shutter appliance unit, pantry, plate drawer and loft.
+- **Story:** "This or that?" sticker: Rolling shutter / Glass shutter.
+
+### 6 · Sat Dec 19 · DON'T BUY 4/8 · Study
 **Caption**
 > Working from home? Here's a 4×6 ft study in three budgets.
 >
@@ -142,20 +173,7 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 - **Alt text:** Study table and unit price in Coimbatore, 4×6 ft from ₹31,200, by Forma Studio.
 - **Story:** question sticker "What do you need on your desk?"
 
-### 7 · Fri Dec 25 · LIVED IN · Rest of the home
-**Caption**
-> Don't stop at the kitchen.
->
-> TV unit and showcase on one wall, bookshelf niches, an upholstered bed wall, a built-in wardrobe and a vanity cabinet. One home in Coimbatore, lived in every day.
->
-> Follow for more real Forma homes.
->
-> #homeinterior #coimbatoreinteriors #formastudio
-
-- **Alt text:** Full home interior in Coimbatore by Forma Studio: TV wall with showcase, bookshelf, upholstered bed wall, wardrobe and vanity.
-- **Story:** "Merry Christmas from Forma Studio" with the bed-wall frame, then repost the reel.
-
-### 8 · Sat Dec 26 · DON'T BUY 5/8 · Crockery
+### 7 · Sun Dec 20 · DON'T BUY 5/8 · Crockery
 **Caption**
 > Glass, light and storage. A 4×6 ft crockery unit from ₹31,200 + GST.
 >
@@ -168,7 +186,7 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 - **Alt text:** Crockery unit design and price in Coimbatore, 4×6 ft from ₹31,200, by Forma Studio.
 - **Story:** poll "Fluted glass or clear glass?"
 
-### 9 · Sun Dec 27 · DON'T BUY 6/8 · 2BHK
+### 8 · Wed Dec 23 · DON'T BUY 6/8 · 2BHK
 **Caption**
 > A full 2BHK in woodwork from ₹3.19 lakh + GST.
 >
@@ -181,11 +199,20 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 - **Alt text:** 2BHK full home interior package in Coimbatore from ₹3.19 lakh, by Forma Studio.
 - **Story:** link sticker to formastudio.site/estimator, "Check your 2BHK in 1 minute".
 
-### Fri Jan 1 · New Year
-- **Grid:** no post needed.
-- **Story:** "Happy New Year from Forma Studio · your home, this year", with a link sticker to formastudio.site.
+### 9 · Fri Dec 25 · LIVED IN · Rest of the home
+**Caption**
+> Don't stop at the kitchen.
+>
+> TV unit and showcase on one wall, bookshelf niches, an upholstered bed wall, a built-in wardrobe and a vanity cabinet. One home in Coimbatore, lived in every day.
+>
+> Follow for more real Forma homes.
+>
+> #homeinterior #coimbatoreinteriors #formastudio
 
-### 10 · Sat Jan 2 · DON'T BUY 7/8 · 3BHK
+- **Alt text:** Full home interior in Coimbatore by Forma Studio: TV wall with showcase, bookshelf, upholstered bed wall, wardrobe and vanity.
+- **Story:** "Merry Christmas from Forma Studio" with the bed-wall frame, then repost the reel.
+
+### 10 · Sat Dec 26 · DON'T BUY 7/8 · 3BHK
 **Caption**
 > One more room. A full 3BHK in woodwork from ₹3.79 lakh + GST.
 >
@@ -198,7 +225,7 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 - **Alt text:** 3BHK full home interior package in Coimbatore from ₹3.79 lakh, by Forma Studio.
 - **Story:** link sticker to formastudio.site/estimator, "Check your 3BHK in 1 minute".
 
-### 11 · Sun Jan 3 · DON'T BUY 8/8 · Movers
+### 11 · Sun Dec 27 · DON'T BUY 8/8 · Movers
 **Caption**
 > Renting in Coimbatore? Furniture that moves with you.
 >
@@ -212,7 +239,33 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 
 - **Alt text:** Forma Movers ready furniture for rented homes in Coimbatore from ₹5,999, by Forma Studio.
 - **Story:** screenshot of the profile showing FORMA / STUDIO with "The full series is on our profile".
-- **After posting:** change the pins (steps above).
+- **After posting:** change the pins (steps in the Schedule section).
+
+### 12 · Wed Dec 30 · Carousel · All 8 in one post
+**Slides:**
+- Slides 1 to 8: the 8 covers at 4:5, in series order (Kitchen, Wardrobe, TV, Study, Crockery, 2BHK, 3BHK, Movers).
+- Last slide: the website and WhatsApp.
+
+**Caption**
+> All 8 DON'T BUY prices in one post. Save it for the day you start your home.
+>
+> Kitchen from ₹1,800 a sq ft. Wardrobe from ₹54,600. TV unit from ₹11,700. Study from ₹31,200. Crockery unit from ₹31,200. Full 2BHK from ₹3.19 lakh. Full 3BHK from ₹3.79 lakh. Forma Movers from ₹5,999. All + GST.
+>
+> Comment the room you're planning and we'll reply with the price for your size.
+>
+> #coimbatoreinteriors #homeinterior #formastudio
+
+- **Alt text:** Forma Studio interior prices in Coimbatore for kitchen, wardrobe, TV unit, study, crockery unit, 2BHK, 3BHK and Forma Movers.
+- **Story:** share the carousel with "Save this for 2027".
+
+### Fri Jan 1 · New Year
+- **Grid:** no post.
+- **Story:** "Happy New Year from Forma Studio · your home, this year", with a link sticker to formastudio.site.
+
+### Sat Jan 2 and Sun Jan 3
+- **Grid:** no post. FORMA STUDIO stays on top.
+- **Sat story:** repost December's best DON'T BUY reel to Stories.
+- **Sun story:** question sticker "Which room are you planning in 2027?". Reply to every answer by DM.
 
 ## After each post (fill log.md after 48 hours)
 - **Watch-through:** views, average watch time, and skip rate in the first 3 seconds.
