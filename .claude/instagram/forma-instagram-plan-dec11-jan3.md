@@ -76,6 +76,8 @@ Rule for every caption: positive only. No extra charges, no "not included", no t
 - **Story:** repost the reel with a countdown sticker "LIVED IN · Kitchen" set to Fri Dec 18, 7:30 pm.
 
 ### 2 · Sat Dec 12 · DON'T BUY 1/8 · Kitchen
+**Busy day:** prepare it on Friday night and schedule it. Go through all the posting steps, then before Share: **Advanced settings → Schedule this post → Sat Dec 12, 7:30 pm**. The pinned comment and replies still need doing after it goes live.
+
 **Caption**
 > One 75 sq ft kitchen. Three budgets.
 >
