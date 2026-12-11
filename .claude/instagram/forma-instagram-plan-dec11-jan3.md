@@ -7,6 +7,8 @@ Account: @forma_studio_7 · Website: formastudio.site · WhatsApp: +91 97873 673
   - **Sat + Sun:** the DON'T BUY series.
   - **Wed:** one extra DON'T BUY reel (added to reach 10K December views).
 - **Time:** **7:30 pm IST** every post.
+- **Daily reminder:** by 10 am IST every day until Jan 3, with that day's post, caption, music and keywords.
+- **Tagging:** no collab or tag of the owner's personal account.
 - **Rule for every caption:** positive only. No extra charges, no "not included", no transport or lighting extras.
 
 ## December target: 10,000 views
@@ -26,8 +28,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 **The pushes (every post):**
 1. **Trending audio:** use trending audio at low volume on every DON'T BUY reel (they are silent). Pick a track with the ↗ arrow in the audio list.
 2. **Share it out:** share every reel to your **Story**, your **WhatsApp status** and 5 to 10 customer or friend chats within the first hour. Views from shared links count.
-3. **Collab invite:** on the 3 LIVED IN reels, invite the homeowner as a **Collaborator** (Tag people → Invite collaborator), if they agree. The reel then also shows to their followers.
-4. **Reply to every comment in the first hour.** Comments keep a reel in the feed longer.
+3. **Reply to every comment in the first hour.** Comments keep a reel in the feed longer.
 
 **Checkpoints (I'll pull the numbers):**
 - **Sun Dec 20 night:** December should be at about 5,500 views. If it's under 4,500, put a **₹500 boost** (Boost → Reach, Coimbatore + 15 km, ages 25 to 45, 3 days) on the best reel so far.
