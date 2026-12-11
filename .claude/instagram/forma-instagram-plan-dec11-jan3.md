@@ -67,7 +67,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 | 9 | Fri Dec 25 | LIVED IN · Rest of the home | Forma-LivedIn-3-RestOfHome.mp4 | frame: "DON'T STOP AT THE KITCHEN. PLAN 4 MORE WALLS." |
 | 10 | Sat Dec 26 | DON'T BUY 7/8 · 3BHK | Forma-3BHK.mp4 | Cover-3BHK.jpg (R M / U D) |
 | 11 | Sun Dec 27 | DON'T BUY 8/8 · Movers | Forma-Movers.mp4 | Cover-Movers.jpg (A ■ / I O) |
-| 12 | **Wed Dec 30** | Carousel: "All 8 prices in one post" | 8 covers at 4:5 (the marketing chat is making them) | first slide = Kitchen |
+| 12 | **Wed Dec 30** | Carousel: "All 8 prices in one post" | 10 slides in Drive > Packages Videos > DON'T BUY - carousel (Forma-Carousel-0 to -9) | first slide = "ALL 8 PRICES" cover |
 | – | Fri Jan 1 | New Year: Story only | | |
 | – | Sat Jan 2 | Story: repost the best DON'T BUY reel of December | | |
 | – | Sun Jan 3 | Story: question sticker "Which room are you planning in 2027?" | | |
@@ -244,8 +244,11 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 ### 12 · Wed Dec 30 · Carousel · All 8 in one post
 **Slides:**
-- Slides 1 to 8: the 8 covers at 4:5, in series order (Kitchen, Wardrobe, TV, Study, Crockery, 2BHK, 3BHK, Movers).
-- Last slide: the website and WhatsApp.
+- Files: Drive > Packages Videos > DON'T BUY - carousel, Forma-Carousel-0.jpg to -9.jpg (1080×1350). Upload in number order.
+- Slide 0: cover "ALL 8 PRICES" with the 8 thumbnails and "Swipe →".
+- Slides 1 to 8: Kitchen, Wardrobe, TV, Study, Crockery, 2BHK, 3BHK, Movers, each with its 3 prices.
+- Slide 9: F logo, "Which one fits your home?", formastudio.site and WhatsApp.
+- Checked Dec 11: every total matches size × rate, "+ 18% GST" on every slide, all text inside the grid crop.
 
 **Caption**
 > All 8 DON'T BUY prices in one post. Save it for the day you start your home.
