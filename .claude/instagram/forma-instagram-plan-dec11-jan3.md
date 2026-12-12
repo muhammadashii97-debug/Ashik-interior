@@ -81,6 +81,12 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 3. The top row now reads **FORMA / STUDIO**. It stays there whatever you post later.
 4. If the order looks wrong, unpin all 3 and pin them again in the opposite order. Pins can be changed any time.
 
+## Meta Verified free week (Max tier)
+- **Start: Mon Dec 21 morning.** That week has 2BHK (Wed 23), LIVED IN Rest of home (Fri 25), 3BHK (Sat 26), Movers and the FORMA STUDIO pin reveal (Sun 27): the most views and the package prices.
+- **Use it for:** the blue badge (needs ID verification, so keep ID and business proof ready; it can take a day or two), and **links on posts and reels**: add formastudio.site/estimator to every reel that week, and also to the Kitchen to Crockery reels already posted, if Instagram allows editing them.
+- **Cancel by Sat Dec 26** (Settings → Meta Verified → Manage subscription). After the trial it costs ₹20,990 a month. Check that the benefits stay until the trial ends. The badge and links go away after the trial.
+- No boost or paid plan without the owner's OK.
+
 ## How to post (same steps every time)
 1. **Upload the video:** **+ → Reel →** select the video.
 2. **Add music:** pick a trending instrumental at low volume. The DON'T BUY videos are silent. The LIVED IN videos have their own sound, so keep it.
