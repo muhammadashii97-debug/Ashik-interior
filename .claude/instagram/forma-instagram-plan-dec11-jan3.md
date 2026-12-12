@@ -1,5 +1,10 @@
 # Forma Studio · Instagram plan · Fri Dec 11 to Sun Jan 3
 
+> **STATUS (Sat Dec 12): the DON'T BUY series is PAUSED.** The owner will give a new start date. Until then:
+> - Only the LIVED IN Fridays go out: **Fri Dec 18 Kitchen**, **Fri Dec 25 Rest of home** (7:30 pm, with their Story cuts).
+> - The DON'T BUY dates, the Dec 30 carousel, the pin reveal and the Meta Verified week below are **on hold**. They get re-dated, in the same order, once the start date is known.
+> - Other days: Stories only.
+
 Account: @forma_studio_7 · Website: formastudio.site · WhatsApp: +91 97873 67367
 
 - **Rhythm:**
@@ -82,7 +87,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 4. If the order looks wrong, unpin all 3 and pin them again in the opposite order. Pins can be changed any time.
 
 ## Meta Verified free week (Max tier)
-- **Start: Mon Dec 21 morning.** That week has 2BHK (Wed 23), LIVED IN Rest of home (Fri 25), 3BHK (Sat 26), Movers and the FORMA STUDIO pin reveal (Sun 27): the most views and the package prices.
+- **On hold until the DON'T BUY restart date.** Start it on the Monday of the week with 2BHK, 3BHK, Movers and the pin reveal. Originally: **Mon Dec 21 morning.** That week has 2BHK (Wed 23), LIVED IN Rest of home (Fri 25), 3BHK (Sat 26), Movers and the FORMA STUDIO pin reveal (Sun 27): the most views and the package prices.
 - **Use it for:** the blue badge (needs ID verification, so keep ID and business proof ready; it can take a day or two), and **links on posts and reels**: add formastudio.site/estimator to every reel that week, and also to the Kitchen to Crockery reels already posted, if Instagram allows editing them.
 - **Cancel by Sat Dec 26** (Settings → Meta Verified → Manage subscription). After the trial it costs ₹20,990 a month. Check that the benefits stay until the trial ends. The badge and links go away after the trial.
 - No boost or paid plan without the owner's OK.
