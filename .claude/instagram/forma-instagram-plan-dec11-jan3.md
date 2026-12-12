@@ -26,9 +26,10 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 - **The new plan:** all 11 videos go out in December (the 8 DON'T BUY reels move up, with one extra post on Wednesdays), plus a recap carousel on Dec 30. 12 posts × 800 = about 9,600. The pushes below take that over 10,000.
 
 **The pushes (every post):**
-1. **Trending audio:** use trending audio at low volume on every DON'T BUY reel (they are silent). Pick a track with the ↗ arrow in the audio list.
+1. **Trending audio:** fast-beat trending Tamil audio on every reel, about 70 to 80% on the silent DON'T BUY reels. Pick a track with the ↗ arrow in the audio list.
 2. **Share it out:** share every reel to your **Story**, your **WhatsApp status** and 5 to 10 customer or friend chats within the first hour. Views from shared links count.
 3. **Reply to every comment in the first hour.** Comments keep a reel in the feed longer.
+4. **Link-sticker story:** on posting nights, add a second Story with a **link sticker** to formastudio.site/estimator ("Get your price"). Instagram sent only 2 website visits in the week to Dec 12, while the site got 5 estimator enquiries.
 
 **Checkpoints (I'll pull the numbers):**
 - **Sun Dec 20 night:** December should be at about 5,500 views. If it's under 4,500, put a **₹500 boost** (Boost → Reach, Coimbatore + 15 km, ages 25 to 45, 3 days) on the best reel so far.
