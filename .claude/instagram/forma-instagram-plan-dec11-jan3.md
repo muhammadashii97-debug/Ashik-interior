@@ -27,9 +27,11 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 **The pushes (every post):**
 1. **Trending audio:** fast-beat trending Tamil audio on every reel, about 70 to 80% on the silent DON'T BUY reels. Pick a track with the ↗ arrow in the audio list.
-2. **Share it out:** share every reel to your **Story**, your **WhatsApp status** and 5 to 10 customer or friend chats within the first hour. Views from shared links count.
+2. **Share it out:** post the **Story cut** (6 to 8 s teaser from Drive > Packages Videos > Story cuts) with a **link sticker to the reel** ("Watch the full reel"; copy the link from the reel's ⋯ menu). Don't put the full reel in Story: people watch it there and the reel loses the view. Then WhatsApp status and 5 to 10 chats with the reel link, all within the first hour. If a Story cut isn't ready, upload the reel video to Story, trim it to the first 6 s (before the prices) and add the same link sticker.
 3. **Reply to every comment in the first hour.** Comments keep a reel in the feed longer.
 4. **Link-sticker story:** on posting nights, add a second Story with a **link sticker** to formastudio.site/estimator ("Get your price"). Instagram sent only 2 website visits in the week to Dec 12, while the site got 5 estimator enquiries.
+
+**What the teaser taught us (Dec 12):** 778 views (527 Instagram + 251 Facebook), skip rate 66.2% (better than our typical), shares and reposts above typical, 0 saves. About 90% of views came in the first 8 hours, so post at 7:30 pm and do every push in the first hour. Keep Share to Facebook ON: it added a third of the views.
 
 **Checkpoints (I'll pull the numbers):**
 - **Sun Dec 20 night:** December should be at about 5,500 views. If it's under 4,500, put a **₹500 boost** (Boost → Reach, Coimbatore + 15 km, ages 25 to 45, 3 days) on the best reel so far.
