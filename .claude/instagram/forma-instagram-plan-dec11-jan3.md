@@ -5,6 +5,8 @@
 > - The DON'T BUY dates, the Dec 30 carousel, the pin reveal and the Meta Verified week below are **on hold**. They get re-dated, in the same order, once the start date is known.
 > - Other days: Stories only.
 
+**Service area:** all of Tamil Nadu, Kerala and Karnataka (owner, Dec 13).
+
 Account: @forma_studio_7 · Website: formastudio.site · WhatsApp: +91 97873 67367
 
 - **Rhythm:**
@@ -38,7 +40,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 **What the teaser taught us (Dec 12):** 778 views (527 Instagram + 251 Facebook), skip rate 66.2% (better than our typical), shares and reposts above typical, 0 saves. About 90% of views came in the first 8 hours, so post at 7:30 pm and do every push in the first hour. Keep Share to Facebook ON: it added a third of the views.
 
-**Keywords over hashtags (Dec 13):** non-followers gave 86% of the Nov 27 arch reel's views but only 39% of the Dec 11 teaser's. Instagram now allows at most 5 hashtags and ranks mainly on caption keywords, on-screen text and alt text. So every caption opens with a search phrase (what + where, e.g. "Modular kitchen storage ideas... in Coimbatore"), uses 5 hashtags (2 topic + #southindianhomes + 2 regional tags rotated across Coimbatore, Kerala, Bangalore, Chennai and Hyderabad; the owner targets all of South India, not only Coimbatore), has full alt text and the Coimbatore location, and asks people to save. No unrelated trending tags.
+**Keywords over hashtags (Dec 13):** non-followers gave 86% of the Nov 27 arch reel's views but only 39% of the Dec 11 teaser's. Instagram now allows at most 5 hashtags and ranks mainly on caption keywords, on-screen text and alt text. So every caption opens with a search phrase (what + where, e.g. "Modular kitchen storage ideas... in Coimbatore"), uses 5 hashtags (2 topic + #southindianhomes + 2 regional tags rotated across Coimbatore, Chennai, Madurai, Kerala/Kochi and Bangalore. Service area confirmed by the owner on Dec 13: all of Tamil Nadu, Kerala and Karnataka. Not Telangana/Andhra, so no Hyderabad tags. Forma Movers delivery outside Coimbatore is not confirmed, so don't claim it), has full alt text and the Coimbatore location, and asks people to save. No unrelated trending tags.
 
 **Checkpoints (I'll pull the numbers):**
 - **Sun Dec 20 night:** December should be at about 5,500 views. If it's under 4,500, put a **₹500 boost** (Boost → Reach, Coimbatore + 15 km, ages 25 to 45, 3 days) on the best reel so far.
@@ -221,7 +223,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 **Caption** (keyword-first, updated Dec 13)
 > Full home interior for a South Indian home: TV unit, bed wall and wardrobe design.
 >
-> TV unit and showcase on one wall, bookshelf niches, an upholstered bed wall, a built-in wardrobe and a vanity cabinet. One home in Coimbatore, lived in every day. Planning a home in South India? Message us.
+> TV unit and showcase on one wall, bookshelf niches, an upholstered bed wall, a built-in wardrobe and a vanity cabinet. One home in Coimbatore, lived in every day. We design homes across Tamil Nadu, Kerala and Karnataka.
 >
 > Save this for your home plan. Follow for more real Forma homes.
 >
