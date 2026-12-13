@@ -38,7 +38,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 **What the teaser taught us (Dec 12):** 778 views (527 Instagram + 251 Facebook), skip rate 66.2% (better than our typical), shares and reposts above typical, 0 saves. About 90% of views came in the first 8 hours, so post at 7:30 pm and do every push in the first hour. Keep Share to Facebook ON: it added a third of the views.
 
-**Keywords over hashtags (Dec 13):** non-followers gave 86% of the Nov 27 arch reel's views but only 39% of the Dec 11 teaser's. Instagram now allows at most 5 hashtags and ranks mainly on caption keywords, on-screen text and alt text. So every caption opens with a search phrase (what + where, e.g. "Modular kitchen storage ideas... in Coimbatore"), uses 5 hashtags (2 topic, 1 niche, 2 local: #coimbatoreinteriors #kovai), has full alt text and the Coimbatore location, and asks people to save. No unrelated trending tags.
+**Keywords over hashtags (Dec 13):** non-followers gave 86% of the Nov 27 arch reel's views but only 39% of the Dec 11 teaser's. Instagram now allows at most 5 hashtags and ranks mainly on caption keywords, on-screen text and alt text. So every caption opens with a search phrase (what + where, e.g. "Modular kitchen storage ideas... in Coimbatore"), uses 5 hashtags (2 topic + #southindianhomes + 2 regional tags rotated across Coimbatore, Kerala, Bangalore, Chennai and Hyderabad; the owner targets all of South India, not only Coimbatore), has full alt text and the Coimbatore location, and asks people to save. No unrelated trending tags.
 
 **Checkpoints (I'll pull the numbers):**
 - **Sun Dec 20 night:** December should be at about 5,500 views. If it's under 4,500, put a **₹500 boost** (Boost → Reach, Coimbatore + 15 km, ages 25 to 45, 3 days) on the best reel so far.
@@ -166,15 +166,15 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 ### 5 · Fri Dec 18 · LIVED IN · Kitchen
 **Caption** (keyword-first, updated Dec 13)
-> Modular kitchen storage ideas from a real home in Coimbatore.
+> Modular kitchen storage ideas from a real South Indian home in Coimbatore, Tamil Nadu.
 >
 > Nothing on the counter: appliances behind a rolling shutter, a tall pantry, a pull-out plate drawer, a built-in plate rack, a drawer for every utensil and loft storage up to the ceiling. Moisture-resistant cabinets, made for daily cooking.
 >
 > Save this for your kitchen plan. Next Friday: the rest of this home.
 >
-> #modularkitchen #kitchenstorage #kitchendesign #coimbatoreinteriors #kovai
+> #modularkitchen #kitchendesign #southindianhomes #keralahomes #coimbatoreinteriors
 
-- **Alt text:** Modular kitchen design in Coimbatore by Forma Studio: rolling shutter appliance unit, tall pantry, pull-out plate drawer, plate rack and loft storage.
+- **Alt text:** Modular kitchen design in a South Indian home, Coimbatore, Tamil Nadu, by Forma Studio: rolling shutter appliance unit, tall pantry, pull-out plate drawer, plate rack and loft storage.
 - **Location:** Coimbatore, Tamil Nadu.
 - **Story:** Story cut (Story-LivedIn-Kitchen) + link sticker to the reel. Later: "This or that?" sticker: Rolling shutter / Glass shutter.
 
@@ -219,15 +219,15 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 ### 9 · Fri Dec 25 · LIVED IN · Rest of the home
 **Caption** (keyword-first, updated Dec 13)
-> Full home interior in Coimbatore: TV unit, bed wall and wardrobe design.
+> Full home interior for a South Indian home: TV unit, bed wall and wardrobe design.
 >
-> TV unit and showcase on one wall, bookshelf niches, an upholstered bed wall, a built-in wardrobe and a vanity cabinet. One home, lived in every day.
+> TV unit and showcase on one wall, bookshelf niches, an upholstered bed wall, a built-in wardrobe and a vanity cabinet. One home in Coimbatore, lived in every day. We design homes across South India.
 >
 > Save this for your home plan. Follow for more real Forma homes.
 >
-> #homeinterior #bedroomdesign #wardrobedesign #coimbatoreinteriors #kovai
+> #homeinterior #bedroomdesign #southindianhomes #bangaloreinteriors #chennaiinteriors
 
-- **Alt text:** Full home interior design in Coimbatore by Forma Studio: TV unit with showcase, bookshelf, upholstered bed wall, built-in wardrobe and vanity.
+- **Alt text:** Full home interior design in a South Indian home, Coimbatore, by Forma Studio: TV unit with showcase, bookshelf, upholstered bed wall, built-in wardrobe and vanity.
 - **Location:** Coimbatore, Tamil Nadu.
 - **Story:** Story cut (Story-LivedIn-RestOfHome) + link sticker to the reel. Later: "Merry Christmas from Forma Studio" with the bed-wall frame.
 
