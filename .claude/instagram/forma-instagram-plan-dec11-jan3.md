@@ -5,7 +5,7 @@
 > - The DON'T BUY dates, the Dec 30 carousel, the pin reveal and the Meta Verified week below are **on hold**. They get re-dated, in the same order, once the start date is known.
 > - Other days: Stories only.
 
-**Service area:** all of Tamil Nadu, Kerala and Karnataka (owner, Dec 13).
+**Service area (owner, Dec 13):** full interiors, including fitting, across all of Tamil Nadu, Kerala and Karnataka. Forma Movers: delivered anywhere in India, including North India; the fitting team for Movers goes within Coimbatore only.
 
 Account: @forma_studio_7 · Website: formastudio.site · WhatsApp: +91 97873 67367
 
@@ -250,7 +250,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 **Caption**
 > Renting in Coimbatore? Furniture that moves with you.
 >
-> 9 ready pieces at fixed prices, from ₹5,999 + GST. Pick your shutter colour, and we fit it at your home. When you move, it comes apart and goes with you. Moving on? We buy it back as store credit.*
+> 9 ready pieces at fixed prices, from ₹5,999 + GST. Pick your shutter colour. We deliver anywhere in India, and our team fits it at your home in Coimbatore. When you move, it comes apart and goes with you. Moving on? We buy it back as store credit.*
 >
 > That's all 8 in the series. Tap our profile to see FORMA STUDIO on top, and follow so you have it when you're ready to build.
 >
