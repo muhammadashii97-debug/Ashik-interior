@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "Skill",
+      "Artifact",
+      "SendUserFile",
+      "mcp__Gmail",
+      "mcp__Google_Drive",
+      "mcp__Google_Calendar",
+      "mcp__Windsor_ai",
+      "mcp__Claude_Docs",
+      "mcp__Canva",
+      "mcp__claude-code-remote"
+    ],
+    "ask": [
+      "mcp__Gmail__trash_message",
+      "mcp__Gmail__trash_thread",
+      "mcp__Gmail__delete_draft",
+      "mcp__Gmail__delete_label",
+      "mcp__Gmail__mark_message_spam",
+      "mcp__Gmail__mark_thread_spam",
+      "mcp__Google_Drive__trash_file",
+      "mcp__Google_Drive__share_file",
+      "mcp__Google_Calendar__delete_event",
+      "mcp__claude-code-remote__archive_session",
+      "mcp__claude-code-remote__delete_trigger"
+    ]
+  }
+}
