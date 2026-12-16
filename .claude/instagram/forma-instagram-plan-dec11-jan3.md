@@ -1,22 +1,20 @@
 # Forma Studio · Instagram plan · Fri Dec 11 to Sun Jan 3
 
-> **STATUS (Wed Dec 16): DON'T BUY RESTARTS Sat Dec 19 with a NEW ORDER (owner).** This table overrides the old schedule and the old day-by-day numbering below. The captions below stay the same apart from each "Follow for part X" line, which follows this order.
+> **STATUS (Wed Dec 16): DON'T BUY RESTARTS Sat Dec 19 in the VIDEO ORDER (owner: no re-render).** This dated table overrides the old dates below. The order matches the numbers and "Next" cards inside the videos, covers, Story cuts and carousel, so every caption is used **exactly as written** in the day-by-day sections.
 >
-> | Date | Post | "Follow" line in caption |
-> |---|---|---|
-> | Fri Dec 18 | LIVED IN · Kitchen | (as written) |
-> | Sat Dec 19 | DON'T BUY 1/8 · Kitchen | Follow for part 2: wardrobes. |
-> | Sun Dec 20 | DON'T BUY 2/8 · Wardrobe | Follow for part 3: crockery units. |
-> | Wed Dec 23 | DON'T BUY 3/8 · Crockery | Follow for part 4: TV units. |
-> | Fri Dec 25 | LIVED IN · Rest of home | (as written) |
-> | Sat Dec 26 | DON'T BUY 4/8 · TV unit | Follow for part 5: study units. |
-> | Sun Dec 27 | DON'T BUY 5/8 · Study | Follow for part 6: a full 2BHK. |
-> | Wed Dec 30 | DON'T BUY 6/8 · 2BHK | Follow for part 7: the 3BHK. |
-> | Sat Jan 2 | DON'T BUY 7/8 · 3BHK | Follow for the last one: furniture for rented homes. |
-> | Sun Jan 3 | DON'T BUY 8/8 · Movers, then the pin change | (as written) |
-> | Wed Jan 6 | Carousel · All 8 prices | (as written) |
->
-> Re-renders asked from the marketing chat on Dec 16: Wardrobe end card (Next: Crockery), Crockery 3/8 (Next: TV), TV 4/8, Study 5/8 (Next: 2BHK), plus covers, Story cuts and the carousel order. Use the "-v3" files once they're in Drive.
+> | Date | Post |
+> |---|---|
+> | Fri Dec 18 | LIVED IN · Kitchen |
+> | Sat Dec 19 | DON'T BUY 1/8 · Kitchen |
+> | Sun Dec 20 | DON'T BUY 2/8 · Wardrobe |
+> | Wed Dec 23 | DON'T BUY 3/8 · TV unit |
+> | Fri Dec 25 | LIVED IN · Rest of home |
+> | Sat Dec 26 | DON'T BUY 4/8 · Study |
+> | Sun Dec 27 | DON'T BUY 5/8 · Crockery |
+> | Wed Dec 30 | DON'T BUY 6/8 · 2BHK |
+> | Sat Jan 2 | DON'T BUY 7/8 · 3BHK |
+> | Sun Jan 3 | DON'T BUY 8/8 · Movers, then the pin change |
+> | Wed Jan 6 | Carousel · All 8 prices |
 >
 > **Ads (proposed, needs the owner's OK on budget):** Phase 1 units, Mon Dec 21 to Sun Dec 27, on the best of Kitchen/Wardrobe, ₹300/day. Phase 2 packages, Thu Dec 31 to Wed Jan 6, on 2BHK, ₹500/day. Phase 3 Movers, Mon Jan 4 to Sun Jan 10, ₹300/day, India-wide metros. Units and packages target Tamil Nadu, Kerala and Karnataka. Goal: WhatsApp messages.
 >
