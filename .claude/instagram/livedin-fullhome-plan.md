@@ -1,4 +1,6 @@
-# LIVED IN · Full Home (Kitchen + Rest of home in ONE video) · post Fri Dec 25, 7:30 pm
+# LIVED IN · Full Home (Kitchen + Rest of home in ONE video) · post Mon Jan 4, 7:30 pm
+
+> **Dec 18 evening:** the post date moved to **Mon Jan 4** (new schedule). The video plan is being rewritten from the start around the real clips in livedin-fullhome-clip-guide.md (DJI 094 leads the kitchen). The sections below are the earlier draft.
 Owner decision (Dec 18): nothing posts tonight. The Kitchen v3 ideas and the Rest of home go into one video, "Every need has a place", about 65 s. DON'T BUY 1/8 Kitchen still posts tomorrow, Sat Dec 19.
 
 **Story:** "Small home. So many things. Where does it all go?" Then the video walks room by room, on a little animated floor map: Kitchen, Living, Bedroom, Bath. Every unit is one need answered: the QUESTION sits on the cleaned build photo, a gold blueprint draws on, a light sweep plays, then the ANSWER comes on the finished clip with callout pins and a Forma tip. It ends on a before/after slider, a "SMALL HOME PLAN · Save this" checklist and the estimator link.
@@ -156,7 +158,7 @@ EXPORTS: "Forma-LivedIn-FullHome.mp4"; "Story-LivedIn-FullHome.mp4" = hook + kit
 "Save-Card-SmallHome.jpg" = the SMALL HOME PLAN card as a still.
 ```
 
-## STEP 4 · Post Fri Dec 25, 7:30 pm
+## STEP 4 · Post Mon Jan 4, 7:30 pm
 **Caption**
 > Small home storage ideas from a real South Indian home in Coimbatore, Tamil Nadu.
 >

@@ -1,27 +1,28 @@
 # Forma Studio · Instagram plan · Fri Dec 11 to Sun Jan 3
 
-> **UPDATE (Fri Dec 18, owner):** no LIVED IN post tonight. Kitchen and Rest of home become ONE video, "LIVED IN · Full Home", posting **Fri Dec 25**. Full plan: livedin-fullhome-plan.md. **Fri Jan 1:** carousel "Bare to lived in" from the same assets.
->
-> **STATUS (Wed Dec 16): DON'T BUY RESTARTS Sat Dec 19 in the VIDEO ORDER (owner: no re-render).** This dated table overrides the old dates below. The order matches the numbers and "Next" cards inside the videos, covers, Story cuts and carousel, so every caption is used **exactly as written** in the day-by-day sections.
+> **STATUS (Fri Dec 18 evening, owner confirmed): NEW SCHEDULE.** It follows the marketing team's doc "Forma Studio – Instagram post & ads plan" (https://claude.ai/artifact/3fndcbHExrPG7Fngo6NpvV). The 8 DON'T BUY videos go out every other day in the video order. This table overrides every older date below. DON'T BUY captions are used **exactly as written** in the day-by-day sections (the "Follow for part X" lines match the order, not the dates).
 >
 > | Date | Post |
 > |---|---|
-> | ~~Fri Dec 18~~ | ~~LIVED IN · Kitchen~~ (moved into the Dec 25 Full Home video) |
 > | Sat Dec 19 | DON'T BUY 1/8 · Kitchen |
-> | Sun Dec 20 | DON'T BUY 2/8 · Wardrobe |
+> | Mon Dec 21 | DON'T BUY 2/8 · Wardrobe |
 > | Wed Dec 23 | DON'T BUY 3/8 · TV unit |
-> | Fri Dec 25 | LIVED IN · Full Home (Kitchen + Rest of home, one video) |
-> | Sat Dec 26 | DON'T BUY 4/8 · Study |
+> | Fri Dec 25 | DON'T BUY 4/8 · Study |
 > | Sun Dec 27 | DON'T BUY 5/8 · Crockery |
-> | Wed Dec 30 | DON'T BUY 6/8 · 2BHK |
-> | Fri Jan 1 | Carousel · Bare to lived in (before/afters + small home checklist) |
-> | Sat Jan 2 | DON'T BUY 7/8 · 3BHK |
-> | Sun Jan 3 | DON'T BUY 8/8 · Movers, then the pin change |
-> | Wed Jan 6 | Carousel · All 8 prices |
+> | Tue Dec 29 | DON'T BUY 6/8 · 2BHK |
+> | Thu Dec 31 | DON'T BUY 7/8 · 3BHK |
+> | Sat Jan 2 | DON'T BUY 8/8 · Movers, then the pin change (pin Movers, then 3BHK, then 2BHK) |
+> | Mon Jan 4 | LIVED IN · Full Home (Kitchen + Rest of home, one reel). Plan: livedin-fullhome-plan.md + livedin-fullhome-clip-guide.md |
+> | Wed Jan 6 | Carousel · Bare to lived in (before/afters + small home checklist) |
+> | Fri Jan 8 onward | One work video every other day (the "All 8 prices" carousel can go in one of these slots, owner to pick) |
 >
-> **Ads (proposed, needs the owner's OK on budget):** Phase 1 units, Mon Dec 21 to Sun Dec 27, on the best of Kitchen/Wardrobe, ₹300/day. Phase 2 packages, Thu Dec 31 to Wed Jan 6, on 2BHK, ₹500/day. Phase 3 Movers, Mon Jan 4 to Sun Jan 10, ₹300/day, India-wide metros. Units and packages target Tamil Nadu, Kerala and Karnataka. Goal: WhatsApp messages.
+> **Boosts (budget not approved yet; owner chose "Coimbatore first, wider later"):** goal WhatsApp messages (+91 97873 67367), ages 25 to 50.
+> - Kitchen: Sun Dec 20 to Tue Dec 22. Area: Coimbatore + 25 km.
+> - Wardrobe: Tue Dec 22 to Thu Dec 24. Area: Coimbatore + 25 km.
+> - 2BHK: Wed Dec 30 to Fri Jan 1. Area: Tamil Nadu, Kerala and Karnataka.
+> - 3BHK: Fri Jan 1 to Sun Jan 3. Area: Tamil Nadu, Kerala and Karnataka.
 >
-> **Meta Verified free week:** start Mon Dec 28, cancel on Sat Jan 2 (it costs ₹20,990 a month after the trial).
+> **Meta Verified:** start the free trial by Fri Jan 1 (needs ID and business proof). Poster ads for Kitchen, Wardrobe, 2BHK and 3BHK run Mon Jan 4 to Sun Jan 10 (wider area: TN/Kerala/Karnataka). Note the trial end date and cancel before it (₹20,990 a month after).
 
 **Service area (owner, Dec 13):** full interiors, including fitting, across all of Tamil Nadu, Kerala and Karnataka. Forma Movers: delivered anywhere in India, including North India; the fitting team for Movers goes within Coimbatore only.
 
