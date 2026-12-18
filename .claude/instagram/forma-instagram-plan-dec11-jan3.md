@@ -183,17 +183,20 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 ### 5 · Fri Dec 18 · LIVED IN · Kitchen
 **Caption** (keyword-first, updated Dec 13)
-> Modular kitchen storage ideas from a real South Indian home in Coimbatore, Tamil Nadu.
+> Small kitchen storage ideas from a real South Indian home in Coimbatore, Tamil Nadu.
 >
-> Nothing on the counter: appliances behind a rolling shutter, a tall pantry, a pull-out plate drawer, a built-in plate rack, a drawer for every utensil and loft storage up to the ceiling. Moisture-resistant cabinets, made for daily cooking.
+> From bare walls to lived in. This U-shaped kitchen is small, so we planned every inch: appliances behind a rolling shutter, a tall pantry, a built-in plate rack and pull-out plate drawer, tandem drawers for every vessel and loft storage up to the ceiling. Nothing left on the counter.
+>
+> Space doesn't matter. Plan your space, plan your kitchen.
 >
 > Save this for your kitchen plan. Next Friday: the rest of this home.
 >
-> #modularkitchen #kitchendesign #southindianhomes #keralahomes #coimbatoreinteriors
+> #modularkitchen #smallkitchen #southindianhomes #keralahomes #coimbatoreinteriors
 
-- **Alt text:** Modular kitchen design in a South Indian home, Coimbatore, Tamil Nadu, by Forma Studio: rolling shutter appliance unit, tall pantry, pull-out plate drawer, plate rack and loft storage.
+- **Video (Dec 18 update):** post the re-edited **Forma-LivedIn-Kitchen-v2** (bare site to lived in), not the old cut. Full plan: livedin-kitchen-today-plan.md. Rest of home gets the same v2 treatment next week, for Fri Dec 25.
+- **Alt text:** Small modular kitchen in a South Indian home in Coimbatore, Tamil Nadu, by Forma Studio, shown from bare site to finished: rolling shutter appliance unit, tall pantry, plate rack, pull-out plate drawer, tandem drawers and loft storage.
 - **Location:** Coimbatore, Tamil Nadu.
-- **Story:** Story cut (Story-LivedIn-Kitchen) + link sticker to the reel. Later: "This or that?" sticker: Rolling shutter / Glass shutter.
+- **Story:** Story-LivedIn-Kitchen-v2 + link sticker to the reel. Later: "This or that?" sticker: Rolling shutter / Glass shutter.
 
 ### 6 · Sat Dec 19 · DON'T BUY 4/8 · Study
 **Caption**
