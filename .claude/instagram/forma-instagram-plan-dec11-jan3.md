@@ -16,11 +16,11 @@
 > | Wed Jan 6 | Carousel · Bare to lived in (before/afters + small home checklist) |
 > | Fri Jan 8 onward | One work video every other day (the "All 8 prices" carousel can go in one of these slots, owner to pick) |
 >
-> **Boosts (budget not approved yet; owner chose "Coimbatore first, wider later"):** goal WhatsApp messages (+91 97873 67367), ages 25 to 50.
+> **Boosts (owner's change, Dec 18 night): 3 boosts, one per category, 3 days each.** The owner plans and sets the budget; nothing starts before that. Goal WhatsApp messages (+91 97873 67367), ages 25 to 50.
 > - Kitchen: Sun Dec 20 to Tue Dec 22. Area: Coimbatore + 25 km.
-> - Wardrobe: Tue Dec 22 to Thu Dec 24. Area: Coimbatore + 25 km.
 > - 2BHK: Wed Dec 30 to Fri Jan 1. Area: Tamil Nadu, Kerala and Karnataka.
-> - 3BHK: Fri Jan 1 to Sun Jan 3. Area: Tamil Nadu, Kerala and Karnataka.
+> - Forma Movers: Sun Jan 3 to Tue Jan 5. Area: all India (main cities); fitting stays Coimbatore only.
+> - No Wardrobe or 3BHK boost.
 >
 > **Meta Verified:** start the free trial by Fri Jan 1 (needs ID and business proof). Poster ads for Kitchen, Wardrobe, 2BHK and 3BHK run Mon Jan 4 to Sun Jan 10 (wider area: TN/Kerala/Karnataka). Note the trial end date and cancel before it (₹20,990 a month after).
 
@@ -61,7 +61,7 @@ What the numbers say (Instagram insights, Nov 12 to Dec 10):
 
 **Keywords over hashtags (Dec 13):** non-followers gave 86% of the Nov 27 arch reel's views but only 39% of the Dec 11 teaser's. Instagram now allows at most 5 hashtags and ranks mainly on caption keywords, on-screen text and alt text. So every caption opens with a search phrase (what + where, e.g. "Modular kitchen storage ideas... in Coimbatore"), uses 5 hashtags (2 topic + #southindianhomes + 2 regional tags rotated across Coimbatore, Chennai, Madurai, Kerala/Kochi and Bangalore. Service area confirmed by the owner on Dec 13: all of Tamil Nadu, Kerala and Karnataka. Not Telangana/Andhra, so no Hyderabad tags. Forma Movers delivery outside Coimbatore is not confirmed, so don't claim it), has full alt text and the Coimbatore location, and asks people to save. No unrelated trending tags.
 
-**Checkpoints (I'll pull the numbers):**
+**Checkpoints (I'll pull the numbers; the ₹500 boost idea below is replaced by the 3 boosts in STATUS):**
 - **Sun Dec 20 night:** December should be at about 5,500 views. If it's under 4,500, put a **₹500 boost** (Boost → Reach, Coimbatore + 15 km, ages 25 to 45, 3 days) on the best reel so far.
 - **Sun Dec 27 night:** if still under 8,500, boost the 2BHK reel the same way.
 
