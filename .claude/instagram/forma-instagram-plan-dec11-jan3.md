@@ -1,17 +1,20 @@
 # Forma Studio · Instagram plan · Fri Dec 11 to Sun Jan 3
 
+> **UPDATE (Fri Dec 18, owner):** no LIVED IN post tonight. Kitchen and Rest of home become ONE video, "LIVED IN · Full Home", posting **Fri Dec 25**. Full plan: livedin-fullhome-plan.md. **Fri Jan 1:** carousel "Bare to lived in" from the same assets.
+>
 > **STATUS (Wed Dec 16): DON'T BUY RESTARTS Sat Dec 19 in the VIDEO ORDER (owner: no re-render).** This dated table overrides the old dates below. The order matches the numbers and "Next" cards inside the videos, covers, Story cuts and carousel, so every caption is used **exactly as written** in the day-by-day sections.
 >
 > | Date | Post |
 > |---|---|
-> | Fri Dec 18 | LIVED IN · Kitchen |
+> | ~~Fri Dec 18~~ | ~~LIVED IN · Kitchen~~ (moved into the Dec 25 Full Home video) |
 > | Sat Dec 19 | DON'T BUY 1/8 · Kitchen |
 > | Sun Dec 20 | DON'T BUY 2/8 · Wardrobe |
 > | Wed Dec 23 | DON'T BUY 3/8 · TV unit |
-> | Fri Dec 25 | LIVED IN · Rest of home |
+> | Fri Dec 25 | LIVED IN · Full Home (Kitchen + Rest of home, one video) |
 > | Sat Dec 26 | DON'T BUY 4/8 · Study |
 > | Sun Dec 27 | DON'T BUY 5/8 · Crockery |
 > | Wed Dec 30 | DON'T BUY 6/8 · 2BHK |
+> | Fri Jan 1 | Carousel · Bare to lived in (before/afters + small home checklist) |
 > | Sat Jan 2 | DON'T BUY 7/8 · 3BHK |
 > | Sun Jan 3 | DON'T BUY 8/8 · Movers, then the pin change |
 > | Wed Jan 6 | Carousel · All 8 prices |
