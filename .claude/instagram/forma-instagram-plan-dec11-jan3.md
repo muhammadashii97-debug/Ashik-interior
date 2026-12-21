@@ -16,6 +16,8 @@
 > | Wed Jan 6 | Carousel · Bare to lived in (before/afters + small home checklist) |
 > | Fri Jan 8 onward | One work video every other day (the "All 8 prices" carousel can go in one of these slots, owner to pick) |
 >
+> **Who posts (owner, Mon Dec 21):** the owner's digital marketing team adds the music and posts/schedules all 8 DON'T BUY reels until Jan 3. I track each post the next morning (time, caption, hashtags, numbers) and flag problems to the owner. Who posts LIVED IN Full Home (Jan 4) is to be confirmed by Jan 2.
+>
 > **Boosts (owner's change, Dec 18 night): 3 boosts, one per category, 3 days each.** The owner plans and sets the budget; nothing starts before that. Goal WhatsApp messages (+91 97873 67367), ages 25 to 50.
 > - Kitchen: Sun Dec 20 to Tue Dec 22. Area: Coimbatore + 25 km.
 > - 2BHK: Wed Dec 30 to Fri Jan 1. Area: Tamil Nadu, Kerala and Karnataka.
