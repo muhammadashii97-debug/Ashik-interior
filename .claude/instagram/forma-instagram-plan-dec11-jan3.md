@@ -1,30 +1,29 @@
 # Forma Studio · Instagram plan · Fri Dec 11 to Sun Jan 3
 
-> **STATUS (Fri Dec 18 evening, owner confirmed): NEW SCHEDULE.** It follows the marketing team's doc "Forma Studio – Instagram post & ads plan" (https://claude.ai/artifact/3fndcbHExrPG7Fngo6NpvV). The 8 DON'T BUY videos go out every other day in the video order. This table overrides every older date below. DON'T BUY captions are used **exactly as written** in the day-by-day sections (the "Follow for part X" lines match the order, not the dates).
+> **STATUS (Tue Dec 22, owner's new plan): the 7 remaining DON'T BUY reels go out Dec 22 to Fri Jan 1, timed for the holiday week (school vacation, office leave, people relaxed and scrolling). Then a paid carousel ad of all 8 posters from Sat Jan 2.** This table overrides every older date below. The marketing team adds the music, writes the final captions and posts; the day-by-day sections stay the caption reference ("Follow for part X" follows the order, not the dates).
 >
-> | Date | Post |
-> |---|---|
-> | Sat Dec 19, re-uploaded Mon Dec 21 2:19 pm | DON'T BUY 1/8 · Kitchen |
-> | Tue Dec 22 (moved from Mon Dec 21; team re-doing music) | DON'T BUY 2/8 · Wardrobe |
-> | Wed Dec 23 | DON'T BUY 3/8 · TV unit |
-> | Fri Dec 25 | DON'T BUY 4/8 · Study |
-> | Sun Dec 27 | DON'T BUY 5/8 · Crockery |
-> | Tue Dec 29 | DON'T BUY 6/8 · 2BHK |
-> | Thu Dec 31 | DON'T BUY 7/8 · 3BHK |
-> | Sat Jan 2 | DON'T BUY 8/8 · Movers, then the pin change (pin Movers, then 3BHK, then 2BHK) |
-> | Mon Jan 4 | LIVED IN · Full Home (Kitchen + Rest of home, one reel). Plan: livedin-fullhome-plan.md + livedin-fullhome-clip-guide.md |
-> | Wed Jan 6 | Carousel · Bare to lived in (before/afters + small home checklist) |
-> | Fri Jan 8 onward | One work video every other day (the "All 8 prices" carousel can go in one of these slots, owner to pick) |
+> | Date | Time (IST) | Post | Why this slot |
+> |---|---|---|---|
+> | Sat Dec 19, re-uploaded Mon Dec 21 2:19 pm | | DON'T BUY 1/8 · Kitchen | done |
+> | Tue Dec 22 | 7:30 pm | 2/8 · Wardrobe | today, already planned |
+> | Thu Dec 24 | 7:30 pm | 3/8 · TV unit | Christmas Eve: offices close early, holiday mood starts, home in the evening (TV unit fits a family evening) |
+> | Sat Dec 26 | 7:30 pm | 4/8 · Study | weekend after Christmas, vacation week; Dec 25 skipped because Kerala families are busy celebrating |
+> | Sun Dec 27 | 12:30 pm | 5/8 · Crockery | Sunday lunch scroll; 17 hours after Study, so it doesn't clash |
+> | Tue Dec 29 | 7:30 pm | 6/8 · 2BHK | middle of the holiday week, families talking about the new year and a new home |
+> | Thu Dec 31 | 12:30 pm | 7/8 · 3BHK | daytime, before New Year's Eve plans (evening feeds are full of party posts) |
+> | Fri Jan 1 | 7:30 pm | 8/8 · Movers, then the pin change (pin Movers, then 3BHK, then 2BHK) | New Year's Day: holiday, "new home this year" mood, people home by evening |
+> | Sat Jan 2 | | Paid carousel ad: all 8 posters | the series is complete, so the ad has 8 reels behind it on the profile |
+> | Mon Jan 4 | | LIVED IN · Full Home (Kitchen + Rest of home, one reel). Plan: livedin-fullhome-plan.md + livedin-fullhome-clip-guide.md | |
+> | Wed Jan 6 | | Carousel · Bare to lived in | |
+> | Fri Jan 8 onward | | One work video every other day | |
 >
-> **Who posts (owner, Mon Dec 21):** the owner's digital marketing team adds the music and posts/schedules all 8 DON'T BUY reels until Jan 3. I track each post the next morning (time, caption, hashtags, numbers) and flag problems to the owner. Who posts LIVED IN Full Home (Jan 4) is to be confirmed by Jan 2.
+> **Who posts (owner, Mon Dec 21):** the owner's digital marketing team adds the music, writes the captions and posts. I track each post the next morning (time, caption, hashtags, numbers) and flag problems to the owner.
 >
-> **Boosts (owner's change, Dec 18 night): 3 boosts, one per category, 3 days each.** The owner plans and sets the budget; nothing starts before that. Goal WhatsApp messages (+91 97873 67367), ages 25 to 50.
-> - Kitchen: Sun Dec 20 to Tue Dec 22. Area: Coimbatore + 25 km.
-> - 2BHK: Wed Dec 30 to Fri Jan 1. Area: Tamil Nadu, Kerala and Karnataka.
-> - Forma Movers: Sun Jan 3 to Tue Jan 5. Area: all India (main cities); fitting stays Coimbatore only.
-> - No Wardrobe or 3BHK boost.
+> **Boosts (owner, Dec 22):** the owner picks which reels to boost based on their reach; I report the best reel on saves, shares and follows 24 hours after each post. Learnings from the Kitchen boost (Dec 21): ₹83.76 brought 590 views and 16 follows (about ₹5 a follower), but the audience was "similar to your followers" (mostly men 18 to 34, no location) and the goal was Profile visits. For the next boosts: Create your own audience, ages 25 to 50, the right area, goal More messages → WhatsApp, ₹100 to ₹150 a day, 3-day duration.
 >
-> **Meta Verified:** start the free trial by Fri Jan 1 (needs ID and business proof). Poster ads for Kitchen, Wardrobe, 2BHK and 3BHK run Mon Jan 4 to Sun Jan 10 (wider area: TN/Kerala/Karnataka). Note the trial end date and cancel before it (₹20,990 a month after).
+> **Carousel ad (Sat Jan 2):** all 8 posters as one carousel ad in Ads Manager (not a boost). Ad plan to follow.
+>
+> **Meta Verified:** start the free trial by Fri Jan 1 if the owner still wants it (needs ID and business proof); cancel before the trial ends (₹20,990 a month after).
 
 **Service area (owner, Dec 13):** full interiors, including fitting, across all of Tamil Nadu, Kerala and Karnataka. Forma Movers: delivered anywhere in India, including North India; the fitting team for Movers goes within Coimbatore only.
 
