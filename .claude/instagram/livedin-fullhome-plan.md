@@ -177,5 +177,5 @@ EXPORTS: "Forma-LivedIn-FullHome.mp4"; "Story-LivedIn-FullHome.mp4" = hook + kit
 - **Pinned comment:** "Which one do you need most in your home? Reply with the number 1 to 11 👇"
 
 **Owner to confirm before export:**
-1. Tandem drawers: **soft-close (confirmed Dec 22)**; full-extension not confirmed, so no full-extension pin.
+1. Tandem drawers: **soft-close and full-extension (both confirmed Dec 22)**.
 2. The bed: **hydraulic lift-up (confirmed Dec 22)**.

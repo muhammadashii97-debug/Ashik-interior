@@ -1,6 +1,6 @@
 # LIVED IN · Full Home · selects + clean-up pack (Dec 22)
 
-Owner confirmed (Dec 22): **tandem drawers are soft-close**; **the bed is a hydraulic lift-up bed**. (Full-extension was not confirmed, so no "full extension" pin.)
+Owner confirmed (Dec 22): **tandem drawers are soft-close and full-extension**; **the bed is a hydraulic lift-up bed**.
 
 Every shot the video will use is now cut out of the raw clips, in story order. Sheet: `livedin-fullhome-selects-sheet.jpg`.
 Files sent to the owner:
@@ -67,3 +67,21 @@ Then I check every cleaned file frame by frame and write the final build prompt 
 - DJI clips (K1 to K8, K11, K12) are 816×1920, narrower than 9:16. In the build, scale to fill 1080 wide (about 1.32x) or use a blurred fill; the subject is centred, so fill works.
 - B2 is landscape (1920×1080): use as a slow pan across a 1080×1920 crop.
 - 60 fps clips: 0.5x slow motion stays smooth. 30 fps clips: use frame blending / optical flow for slow motion.
+
+## DONE Dec 22: cleaned by me (no CapCut needed)
+I installed an AI eraser (LaMa) in the work session. For each clip it cleaned one frame, then tracked that clean patch through every frame, so nothing flickers. All clips were also converted from iPhone HDR to standard colour (bt709), so iPhone and DJI shots match.
+Final pack sent to the owner: `FullHome-final-clean-pack.zip` (21 clips + 3 photos). Before/after sheet: `livedin-fullhome-cleaned-before-after.jpg`.
+
+| File | What was done | Length |
+|---|---|---|
+| clip_K5-clean | Chimney cable removed | 5.5 s |
+| clip_K9-clean | Stabilised + cropped to the rack, 1080×1350 (pot, stains, tap, head out of frame) | 0.8 s (use 0.5x) |
+| clip_K11-clean | Orange cast removed, colours matched to DJI 094 | 13 s |
+| clip_L2-clean | Set-top box, wires, cable, wall marks removed | 1.3 s |
+| clip_L3-clean | Inverter, tissue box, router, wires removed | 1.1 s |
+| clip_L4-clean | Wire, paint patch, bag removed | 1.7 s |
+| clip_B3-clean | Boxes on top removed; ends before the clothes pile | 1.9 s |
+| clip_T1b-clean | Green sticker, seal and printed film removed | 1.8 s |
+| H04 / H05 / H07 -clean.jpg | Leaning plywood + boards (bed photos), bags and cloth (wardrobe) removed | photos |
+
+Dropped: B3b, T1, T2 (B3 and T1b cover them). K6: crop the top 10% in the edit to hide the cable. All other clips unchanged (already clean), in the same pack.
