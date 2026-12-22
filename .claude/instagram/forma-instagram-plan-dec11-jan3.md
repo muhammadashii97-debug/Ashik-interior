@@ -4,8 +4,8 @@
 >
 > | Date | Post |
 > |---|---|
-> | Sat Dec 19 | DON'T BUY 1/8 · Kitchen |
-> | Mon Dec 21 | DON'T BUY 2/8 · Wardrobe |
+> | Sat Dec 19, re-uploaded Mon Dec 21 2:19 pm | DON'T BUY 1/8 · Kitchen |
+> | Tue Dec 22 (moved from Mon Dec 21; team re-doing music) | DON'T BUY 2/8 · Wardrobe |
 > | Wed Dec 23 | DON'T BUY 3/8 · TV unit |
 > | Fri Dec 25 | DON'T BUY 4/8 · Study |
 > | Sun Dec 27 | DON'T BUY 5/8 · Crockery |
