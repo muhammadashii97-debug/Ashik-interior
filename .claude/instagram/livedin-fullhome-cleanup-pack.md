@@ -1,0 +1,69 @@
+# LIVED IN · Full Home · selects + clean-up pack (Dec 22)
+
+Owner confirmed (Dec 22): **tandem drawers are soft-close**; **the bed is a hydraulic lift-up bed**. (Full-extension was not confirmed, so no "full extension" pin.)
+
+Every shot the video will use is now cut out of the raw clips, in story order. Sheet: `livedin-fullhome-selects-sheet.jpg`.
+Files sent to the owner:
+- `FullHome-selects-clips.zip` = 24 short clips, `clip_<code>.mp4` (H.264, upright, original frame rate: DJI 60 fps, iPhone 30 fps).
+- `FullHome-selects-frames.zip` = one full-size still per clip, `frame_<code>.jpg`.
+
+Codes match `livedin-fullhome-clip-guide.md`. (Build photos keep their own names: K01 to K11 for the kitchen, H01 to H08 for the home.)
+
+## What to clean (only these 11; the other 13 are good as they are)
+
+| Code | Shot | Remove | Best method |
+|---|---|---|---|
+| **K5** | Glide to chimney and hob | Black chimney cable hanging on the tiles (optional) | CapCut AI remove on the clip (cable doesn't move) |
+| **K6** | Tandem drawer top-down | Same cable at the top of the frame (optional) | Crop the top 10%, or CapCut AI remove |
+| **K9** | Plate rack above the sink | Brown stains on the tiles under the rack, taped tap pipe, water pot and cup, the head at the right | **Crop to the rack** (top 60%, centre-left), then AI clean what is left |
+| **K11** | Wide kitchen | Very orange colour (no objects to remove) | Colour only: temperature −25 to −30, tint slightly green, to match K1 to K8 |
+| **L2** | Navy TV wall | Set-top box, wires, white cable on the TV unit and floor | CapCut AI remove (3 s clip, slow pan) |
+| **L3** | Showcase | Black inverter box and wires on the bottom shelf and floor | Crop the bottom 25%, or AI remove |
+| **L4** | Navy wall, zigzag ledge | Hanging wire, white paint patch, bag on the chair | AI remove, or skip this shot (optional) |
+| **B3** / **B3b** | Sliding wardrobe | Cardboard boxes on top, clothes pile at the left | Use whichever take is cleaner; crop the top + left, then AI remove what is left |
+| **T1** / **T1b** | Vanity + basin | Green printed protective sticker around the basin | AI remove (basin doesn't move: easy) |
+| **T2** | Vanity top-down | Same green sticker | AI remove |
+
+Also still to clean if not done yet: build photos **H04, H05** (lift-up bed) and **H07** (wardrobe inside); prompts are in `livedin-fullhome-plan.md`, Step 1. The kitchen build photos K01 to K11 were cleaned for v2; reuse those.
+
+## How to clean (cheapest first)
+1. **Crop or trim** it out. Most problems sit at the edge.
+2. **Video AI remove** (CapCut: select the clip → Edit → AI remove / Eraser → brush over the item; it tracks it through the clip). Or a text-prompt video tool (Runway): paste the VIDEO prompt below.
+3. **If the video result flickers or warps:** clean the `frame_<code>.jpg` still with Gemini / ChatGPT using the PHOTO prompt below, and we use that still with a slow push-in (about 1.5 s) instead of the clip.
+
+After every AI edit, play it full size. If any cabinet, handle, shutter, tile, basin or appliance moved, bent or changed colour, don't use it: go back to cropping.
+
+**VIDEO PROMPT** (base + the line for that clip)
+```
+Remove only the items described below from this video. Keep every cabinet, shutter, door, handle,
+basin, tile, appliance, the person's hands and the camera movement exactly the same. Do not change
+colours, add objects, or alter the shape of anything. Natural, photorealistic, no flicker.
+```
+
+**PHOTO PROMPT** (for frame_<code>.jpg; base + the same line)
+```
+Edit this real photo of a finished home interior. Remove only the items described below and fill
+the area with the same wall, tile, floor or cabinet surface around it. KEEP EXACTLY THE SAME: every
+cabinet, shutter, door, handle, basin, tile pattern, appliance, light, wall colour, window and the
+camera angle. Do not move, reshape, recolour, add or remove anything else. Do not add decor, plants
+or people. Do not crop or extend. Photorealistic, sharp, same lighting, highest resolution.
+```
+
+| Code | Line to add (both prompts) |
+|---|---|
+| K5 / K6 | `Remove the black power cable hanging down the wall tiles from the chimney.` |
+| K9 | `Remove the brown water stains and marks on the white wall tiles below the plate rack, the taped tap pipe on the wall, the steel water pot and the cup beside the sink, and the person's head on the right. The tiles should look clean and continuous.` |
+| L2 | `Remove the set-top box, all wires and the white cable on the TV unit and the floor. The TV unit shelves should look empty and clean.` |
+| L3 | `Remove the black inverter box and the wires on the bottom shelf and floor.` |
+| L4 | `Remove the hanging wire and the white paint patch on the navy wall, and the bag on the chair.` |
+| B3 / B3b | `Remove the cardboard boxes on top of the wardrobe and the clothes pile on the left. Keep the wardrobe top edge and wall clean.` |
+| T1 / T1b / T2 | `Remove the green printed protective sticker tape wrapped around the basin, so the basin is plain smooth beige.` |
+
+## Send back
+Upload the cleaned files to one Drive folder, same names with `-clean` added (for example `clip_K9-clean.mp4`, `frame_T1-clean.jpg`). Untouched clips don't need re-uploading.
+Then I check every cleaned file frame by frame and write the final build prompt for the editing bot.
+
+## Note for the build (later)
+- DJI clips (K1 to K8, K11, K12) are 816×1920, narrower than 9:16. In the build, scale to fill 1080 wide (about 1.32x) or use a blurred fill; the subject is centred, so fill works.
+- B2 is landscape (1920×1080): use as a slow pan across a 1080×1920 crop.
+- 60 fps clips: 0.5x slow motion stays smooth. 30 fps clips: use frame blending / optical flow for slow motion.
