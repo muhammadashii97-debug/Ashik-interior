@@ -1,5 +1,7 @@
 # LIVED IN · Full Home (Kitchen + Rest of home in ONE video) · post Mon Jan 4, 7:30 pm
 
+> **Dec 23: the FINAL build prompt is now `livedin-fullhome-remotion-prompt.md`** (graded v2 clips, quick-bite hook, slow-motion beats, 11 needs). This file is the older draft, kept for reference.
+
 > **Dec 18 evening:** the post date moved to **Mon Jan 4** (new schedule). The video plan is being rewritten from the start around the real clips in livedin-fullhome-clip-guide.md (DJI 094 leads the kitchen). The sections below are the earlier draft.
 Owner decision (Dec 18): nothing posts tonight. The Kitchen v3 ideas and the Rest of home go into one video, "Every need has a place", about 65 s. DON'T BUY 1/8 Kitchen still posts tomorrow, Sat Dec 19.
 
