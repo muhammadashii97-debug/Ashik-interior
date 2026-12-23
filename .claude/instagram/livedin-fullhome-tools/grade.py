@@ -2,7 +2,7 @@
 baked into a per-clip 3D LUT (.cube) so every frame of a clip gets the identical transform (no flicker)."""
 import sys, json, subprocess, cv2, numpy as np
 
-TARGET = dict(neutral_a=0.8, neutral_b=4.0, black=4.0, white=96.0, mid=58.0)
+TARGET = dict(neutral_a=1.8, neutral_b=7.5, black=3.5, white=97.0, mid=62.0)
 
 def sample_frames(path, n=9):
     d = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',path]))
@@ -49,17 +49,17 @@ def transform(labv, m, look=True, wb_strength=0.85, mid_strength=0.6):
     if look:
         # --- premium look: filmic S-curve with highlight roll-off
         x = L/100
-        s = x + 0.065*np.sin(2*np.pi*(x-0.5))   # S-curve: deeper shadows, brighter upper mids
+        s = x + 0.09*np.sin(2*np.pi*(x-0.5))   # S-curve: deeper shadows, brighter upper mids
         s = np.where(s > 0.86, 0.86 + (s-0.86)*0.62, s)          # roll off highlights
         s = np.where(s < 0.04, 0.04*np.power(np.clip(s/0.04,0,1), 1.25), s)  # rich blacks
         L = 100*np.clip(s, 0, 1)
         # vibrance: lift muted colours more than saturated ones; small global saturation
         C = np.hypot(a, b) + 1e-6
-        k = 1.08*(1 + 0.35*(1 - smooth(C, 0, 50)))
+        k = 1.13*(1 + 0.42*(1 - smooth(C, 0, 50)))
         a *= k; b *= k
         # split tone: clean slightly cool shadows, warm highlights (interior-magazine look)
         sh = 1 - smooth(L, 15, 45); hl = smooth(L, 55, 92)
-        a += -0.6*sh + 1.2*hl; b += -2.0*sh + 3.5*hl
+        a += -0.4*sh + 2.0*hl; b += -1.5*sh + 5.5*hl
     return np.stack([L, a, b], -1)
 
 def write_cube(path, m, n=33):

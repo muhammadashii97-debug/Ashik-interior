@@ -94,3 +94,9 @@ Owner ask: every frame of the full reel at the same colour, contrast and vibranc
 - Sent: `FullHome-graded-pack.zip` (21 graded clips `clip_<code>-graded.mp4`, 3 graded photos, `Forma-LIVED-IN.cube`), `FullHome-grade-preview.mp4` (all shots back to back), before/after sheet `livedin-fullhome-grade-before-after.jpg`.
 - **Editor rule:** use the -graded files and do NOT add another filter/LUT on them. Apply `Forma-LIVED-IN.cube` only to anything new (extra clips, build photos K01-K11 / H01-H08) so it matches.
 - Tools to redo it: `livedin-fullhome-tools/` (render.sh = grade one clip).
+
+## v2 Dec 23: warmer, brighter, punchier + every file 1080×1920 portrait
+- Owner: "more warmer, brighter or punchier" and "same portrait, not mixed".
+- Grade v2 target: warm whites (a +1.8, b +7.5), mid 62, black 3.5, white 97; stronger S-curve, saturation 1.13 + vibrance 0.42, warmer highlights; more clarity. Measured +4 to +9 brighter than v1.
+- All 21 clips are now **1080×1920 full-screen portrait**: DJI clips filled to width and centre-cropped (K4 and K5 framed higher so the wall unit and chimney stay in); K9 re-cut as 9:16 from the stabilised source (0.65 s, use 0.5x); B2 (landscape) turned into a portrait pan from the bed to the headboard (softer, use as a short insert or skip). Photos H04/H05/H07 also 1080×1920.
+- Sent: `FullHome-graded-v2-pack.zip`, `FullHome-grade-v2-preview.mp4`. v1 files are replaced by v2.
