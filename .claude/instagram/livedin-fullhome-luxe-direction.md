@@ -21,3 +21,8 @@ Owner (Dec 23): shared a reference reel ("Perspectives" watermark) and asked for
 ## Files
 - Sample: `Forma-LivedIn-LUXE-sample.mp4` (20.2 s, 1080x1920), compare sheet `livedin-fullhome-luxe-vs-v2.jpg`.
 - Tools: `grade_lux.py`, `render_lux.sh`, `lux_photo.py`, `luxcut.sh` in `livedin-fullhome-tools/`.
+
+## Beat-synced cut (Dec 23)
+- Reference track: about 83.4 BPM, first beat 0.10 s, quiet intro, drop at 10.9 s (beat 15).
+- `Forma-LivedIn-LUXE-beat.mp4` (26.0 s, silent): every cut on a beat; kitchen and living in the quiet intro, bedroom reveal on the drop, 4 one-beat hero cuts, end card. Tool: `luxcut_beat.py`.
+- Music is added in Instagram with "Use audio" on the reference reel, starting at 0:00 (licensed in-app). Not baked into the file.
