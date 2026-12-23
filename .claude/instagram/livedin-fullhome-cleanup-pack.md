@@ -85,3 +85,12 @@ Final pack sent to the owner: `FullHome-final-clean-pack.zip` (21 clips + 3 phot
 | H04 / H05 / H07 -clean.jpg | Leaning plywood + boards (bed photos), bags and cloth (wardrobe) removed | photos |
 
 Dropped: B3b, T1, T2 (B3 and T1b cover them). K6: crop the top 10% in the edit to hide the cable. All other clips unchanged (already clean), in the same pack.
+
+## DONE Dec 23: one premium grade on every shot ("Forma LIVED IN")
+Owner ask: every frame of the full reel at the same colour, contrast and vibrance, looking premium.
+- **Per clip:** measured white balance (neutral surfaces) and exposure (black/white points, mid-tone), corrected to one target: warm-neutral whites, black 4, white 96, mid 58 (Lab). The fix is baked into a per-clip 3D LUT, so every frame of a clip gets exactly the same correction (no flicker).
+- **Same look on all:** filmic S-curve (deeper shadows, brighter upper mids), soft highlight roll-off, rich blacks, vibrance (muted colours lifted more than strong ones), clean cool shadows + warm highlights, clarity + fine sharpen, subtle vignette.
+- **Quality:** light denoise on iPhone clips; handheld iPhone clips (L1-L4, B1-B3, T1b, K10) stabilised (vidstab, auto zoom, no black edges).
+- Sent: `FullHome-graded-pack.zip` (21 graded clips `clip_<code>-graded.mp4`, 3 graded photos, `Forma-LIVED-IN.cube`), `FullHome-grade-preview.mp4` (all shots back to back), before/after sheet `livedin-fullhome-grade-before-after.jpg`.
+- **Editor rule:** use the -graded files and do NOT add another filter/LUT on them. Apply `Forma-LIVED-IN.cube` only to anything new (extra clips, build photos K01-K11 / H01-H08) so it matches.
+- Tools to redo it: `livedin-fullhome-tools/` (render.sh = grade one clip).
