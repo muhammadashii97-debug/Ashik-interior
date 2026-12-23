@@ -1,5 +1,7 @@
 # LIVED IN · Full Home · FINAL build prompt (Remotion) · post Mon Jan 4, 7:30 pm
 
+> **Dec 23: superseded by `livedin-fullhome-remotion-prompt-v2-cinematic.md`** (owner: cut 1 felt like a teaching video, 2 landscape frames).
+
 Concept: **"Fast first, then slow."** 0 to 4 s is a quick bite: 9 of the best moments cut on the beat at double speed, so people see the whole home and stay. Then the video slows down and shows each idea one by one in smooth slow motion, as a need and its answer. It ends with a before/after slider, a save card and the estimator link.
 
 Length 60.0 s (1800 frames at 30 fps), 1080×1920. Every clip is from the graded v2 pack (warm premium grade, all 1080×1920).
