@@ -6,11 +6,14 @@
 > |---|---|---|
 > | Thu Dec 31 | 12:30 pm | 7/7 · 3BHK, **new file** (badge 7 / 7, end card "Next: real Forma homes"). The old Drive file Forma-3BHK.mp4 says "Next in the series: Forma Movers": do not post it. Last caption line: "That's all 7 in the series. Follow for real Forma homes!" |
 > | Thu Dec 31 | after the 3BHK | TV unit reel cover changed to Cover-TV-FormaStudio.jpg (A / I O tile), then the pins: TV unit first, then 3BHK, then 2BHK last, so the row reads FORMA / STUDIO |
-> | Fri Jan 1 | | No post (New Year Story only, optional) |
-> | Sat Jan 2 | 12:30 pm suggested | Carousel "All 7 prices" (Forma-Carousel-0 to -8), date set by the owner on Dec 30. Paid carousel ad with 7 cards the same day, only once the owner approves the budget |
+> | Thu Dec 31 | about 7:30 pm | Owner boosts the 2BHK reel: Profile visits, ₹100 a day x 3 days = ₹300, ages 25 to 50, Coimbatore + 40 km, Tiruppur, Erode |
+> | Fri Jan 1 to Tue Jan 5 | | Paid 7-card carousel ad, goal WhatsApp messages. **Budget approved by the owner on Dec 30: ₹200 a day x 5 days = ₹1,000.** The owner or team starts it. Check on Sun Jan 3: no real chats by then = switch the goal to profile visits. No post on Jan 1 |
+> | Sat Jan 2 | 7:30 pm suggested | Carousel "All 7 prices" (Forma-Carousel-0 to -8), date set by the owner on Dec 30. Suggested time now 7:30 pm (evening posts do better) |
 > | Mon Jan 4 | | LIVED IN beat cut, only if the owner approves it |
 > | Wed Jan 6 | | Carousel · Bare to lived in |
 > | later | | Forma Movers, after the new shop opens |
+>
+> **These dates override the text of the daily scheduled task: the ad budget is approved, so don't ask again.**
 >
 > **Website:** Movers stays on the website (owner, Dec 30).
 >

@@ -1,5 +1,7 @@
 # Carousel ad · Sat Jan 2 · all 7 DON'T BUY prices
 
+> **UPDATE (owner, Dec 30):** runs **Fri Jan 1 to Tue Jan 5, ₹200 a day, ₹1,000 total (approved)**. Goal: **WhatsApp messages** to +91 97873 67367, not website traffic: the Wardrobe boost to the estimator brought visits but no leads. Pre-filled message: "Hi Forma Studio, I want a price for: (kitchen / wardrobe / 2BHK / 3BHK). My area is:". Places: Coimbatore + 40 km, Tiruppur, Erode. Check on Sun Jan 3; if there are no real chats, switch to profile visits. This overrides the budget, goal, link and place lines below.
+
 Paid carousel ad in **Ads Manager** (not a boost), from the **new ad account made for the Instagram account**.
 Nothing starts until the owner approves the budget. I never start or change an ad.
 
