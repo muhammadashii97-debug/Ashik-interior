@@ -6,15 +6,17 @@
 > |---|---|---|
 > | Thu Dec 31 | 12:30 pm | 7/7 · 3BHK, **new file** (badge 7 / 7, end card "Next: real Forma homes"). The old Drive file Forma-3BHK.mp4 says "Next in the series: Forma Movers": do not post it. Last caption line: "That's all 7 in the series. Follow for real Forma homes!" |
 > | Thu Dec 31 | after the 3BHK | TV unit reel cover changed to Cover-TV-FormaStudio.jpg (A / I O tile), then the pins: TV unit first, then 3BHK, then 2BHK last, so the row reads FORMA / STUDIO |
-> | Fri Jan 1 | 7:30 pm | Organic carousel "All 7 prices" (Forma-Carousel-0 to -8), suggested for the free Movers slot |
-> | Sat Jan 2 | | Paid carousel ad, 7 cards (budget needs the owner's approval) |
+> | Fri Jan 1 | | No post (New Year Story only, optional) |
+> | Sat Jan 2 | 12:30 pm suggested | Carousel "All 7 prices" (Forma-Carousel-0 to -8), date set by the owner on Dec 30. Paid carousel ad with 7 cards the same day, only once the owner approves the budget |
 > | Mon Jan 4 | | LIVED IN beat cut, only if the owner approves it |
 > | Wed Jan 6 | | Carousel · Bare to lived in |
 > | later | | Forma Movers, after the new shop opens |
 >
+> **Website:** Movers stays on the website (owner, Dec 30).
+>
 > **Drive:** Movers files go in Marketing > "Forma Movers - ON HOLD (until new shop)". Old 8-part slides are in its subfolder "Old 8-part versions (do not post)".
 >
-> **Caption for the Jan 1 carousel:** All 7 DON'T BUY prices in one post. Save it for the day you start your home. / Kitchen from ₹1,800/sq.ft. Wardrobe, TV unit, study and crockery from ₹1,300/sq.ft. Full 2BHK from ₹3.19L. Full 3BHK from ₹3.79L. / Prices + 18% GST. / Check your own price in 1 minute. Link in bio!
+> **Caption for the Jan 2 carousel:** All 7 DON'T BUY prices in one post. Save it for the day you start your home. / Kitchen from ₹1,800/sq.ft. Wardrobe, TV unit, study and crockery from ₹1,300/sq.ft. Full 2BHK from ₹3.19L. Full 3BHK from ₹3.79L. / Prices + 18% GST. / Check your own price in 1 minute. Link in bio!
 
 > **STATUS (Tue Dec 22, owner's new plan): the 7 remaining DON'T BUY reels go out Dec 22 to Fri Jan 1, timed for the holiday week (school vacation, office leave, people relaxed and scrolling). Then a paid carousel ad of all 8 posters from Sat Jan 2.** This table overrides every older date below. The marketing team adds the music, writes the final captions and posts; the day-by-day sections stay the caption reference ("Follow for part X" follows the order, not the dates).
 >
