@@ -15,6 +15,8 @@
 >
 > **These dates override the text of the daily scheduled task: the ad budget is approved, so don't ask again.**
 >
+> **DONE Thu Dec 31 (owner's screenshot, 6:44 pm):** 3BHK posted, TV unit cover changed, pins set, top row reads FORMA / STUDIO. Don't ask about the pins again. Total views shown in the app (boosts included): Wardrobe 9,643, Kitchen 6,127, TV unit 496, Study 447, Crockery 278, 2BHK 229, 3BHK 42.
+>
 > **Website:** Movers stays on the website (owner, Dec 30).
 >
 > **Drive:** Movers files go in Marketing > "Forma Movers - ON HOLD (until new shop)". Old 8-part slides are in its subfolder "Old 8-part versions (do not post)".
