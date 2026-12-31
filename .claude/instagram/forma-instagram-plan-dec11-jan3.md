@@ -19,6 +19,8 @@
 >
 > **FINAL COVERS (owner approved Thu Dec 31):** one continuous home (wardrobe, open kitchen, sofa, TV wall turned to the sofa) across Cover-2BHK-FINAL, Cover-3BHK-FINAL and Cover-TV-FINAL. All three must be used together. They replace Cover-2BHK, Cover-3BHK and Cover-TV-FormaStudio. The 2BHK boost starts only after the covers are changed. When Movers is posted, its cover must be made from the same room photo (tools/split.py), not the old Cover-Movers.jpg.
 >
+> **Status Thu Dec 31 evening:** the owner started the 2BHK boost and changed the 3BHK and TV unit covers. The 2BHK cover could not be changed while boosting. Advice given: pause the boost, try the cover, resume; if still blocked, let the boost finish and change it after. Ask once whether it is done.
+>
 > **Website:** Movers stays on the website (owner, Dec 30).
 >
 > **Drive:** Movers files go in Marketing > "Forma Movers - ON HOLD (until new shop)". Old 8-part slides are in its subfolder "Old 8-part versions (do not post)".
