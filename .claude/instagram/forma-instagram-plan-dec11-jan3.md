@@ -11,11 +11,13 @@
 > | Sat Jan 2 | 7:30 pm suggested | Carousel "All 7 prices" (Forma-Carousel-0 to -8), date set by the owner on Dec 30. Suggested time now 7:30 pm (evening posts do better) |
 > | Mon Jan 4 | | LIVED IN beat cut, only if the owner approves it |
 > | Wed Jan 6 | | Carousel · Bare to lived in |
-> | after the new shop opens | | 8/8 · Forma Movers (Forma-Movers.mp4). Then the pin row can use Cover-Movers.jpg again |
+> | after the new shop opens | | 8/8 · Forma Movers (Forma-Movers.mp4). |
 >
 > **These dates override the text of the daily scheduled task: the ad budget is approved, so don't ask again.**
 >
 > **DONE Thu Dec 31 (owner's screenshot, 6:44 pm):** 3BHK posted, TV unit cover changed, pins set, top row reads FORMA / STUDIO. Don't ask about the pins again. Total views shown in the app (boosts included): Wardrobe 9,643, Kitchen 6,127, TV unit 496, Study 447, Crockery 278, 2BHK 229, 3BHK 42.
+>
+> **FINAL COVERS (owner approved Thu Dec 31):** one continuous home (wardrobe, open kitchen, sofa, TV wall turned to the sofa) across Cover-2BHK-FINAL, Cover-3BHK-FINAL and Cover-TV-FINAL. All three must be used together. They replace Cover-2BHK, Cover-3BHK and Cover-TV-FormaStudio. The 2BHK boost starts only after the covers are changed. When Movers is posted, its cover must be made from the same room photo (tools/split.py), not the old Cover-Movers.jpg.
 >
 > **Website:** Movers stays on the website (owner, Dec 30).
 >
