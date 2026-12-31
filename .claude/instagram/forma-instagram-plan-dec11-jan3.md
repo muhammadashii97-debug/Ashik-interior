@@ -21,6 +21,8 @@
 >
 > **Status Thu Dec 31 evening:** the owner started the 2BHK boost and changed the 3BHK and TV unit covers. The 2BHK cover could not be changed while boosting. Advice given: pause the boost, try the cover, resume; if still blocked, let the boost finish and change it after. Ask once whether it is done.
 >
+> **Update Fri Jan 1, 1:34 am:** the 2BHK boost is running (2,446 views, up from 229). Its cover cannot be changed, even when paused. The owner chose new 3BHK and TV unit covers that continue the kitchen on the live 2BHK cover. See dont-buy-7/match-2bhk/README.md. This replaces the FINAL COVERS line above. Do not boost 3BHK or TV unit until their covers are final.
+>
 > **Website:** Movers stays on the website (owner, Dec 30).
 >
 > **Drive:** Movers files go in Marketing > "Forma Movers - ON HOLD (until new shop)". Old 8-part slides are in its subfolder "Old 8-part versions (do not post)".
