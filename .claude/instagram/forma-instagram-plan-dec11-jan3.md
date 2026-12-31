@@ -1,17 +1,17 @@
 # Forma Studio · Instagram plan · Fri Dec 11 to Sun Jan 3
 
-> **CHANGE (owner, Wed Dec 30): Forma Movers is ON HOLD.** The shop is moving; Movers pieces will be tried out once the new shop is ready, and only then posted. The DON'T BUY series ends at **7 of 7 (3BHK)**. This block overrides everything below, including every "8/8", "Movers" and pin line.
+> **CHANGE (owner, Wed Dec 30, updated Thu Dec 31): Forma Movers is ON HOLD, not cancelled.** The shop is moving; Movers pieces will be tried out once the new shop is ready, then Movers is posted as **8/8**. The series keeps its x/8 numbers. This block overrides everything below.
 >
 > | Date | Time (IST) | Post |
 > |---|---|---|
-> | Thu Dec 31 | 12:30 pm | 7/7 · 3BHK, **new file** (badge 7 / 7, end card "Next: real Forma homes"). The old Drive file Forma-3BHK.mp4 says "Next in the series: Forma Movers": do not post it. Last caption line: "That's all 7 in the series. Follow for real Forma homes!" |
+> | Thu Dec 31 | **5:00 pm** | 7/8 · 3BHK, the **original file** Forma-3BHK.mp4 (owner, Dec 31: keep 7/8 so it matches the other reels). Its end card says "Next in the series: Forma Movers", which is fine because Movers comes later. The 7/7 version is not used |
 > | Thu Dec 31 | after the 3BHK | TV unit reel cover changed to Cover-TV-FormaStudio.jpg (A / I O tile), then the pins: TV unit first, then 3BHK, then 2BHK last, so the row reads FORMA / STUDIO |
 > | Thu Dec 31 | about 7:30 pm | Owner boosts the 2BHK reel: Profile visits, ₹100 a day x 3 days = ₹300, ages 25 to 50, Coimbatore + 40 km, Tiruppur, Erode |
 > | Fri Jan 1 to Tue Jan 5 | | Paid 7-card carousel ad, goal WhatsApp messages. **Budget approved by the owner on Dec 30: ₹200 a day x 5 days = ₹1,000.** The owner or team starts it. Check on Sun Jan 3: no real chats by then = switch the goal to profile visits. No post on Jan 1 |
 > | Sat Jan 2 | 7:30 pm suggested | Carousel "All 7 prices" (Forma-Carousel-0 to -8), date set by the owner on Dec 30. Suggested time now 7:30 pm (evening posts do better) |
 > | Mon Jan 4 | | LIVED IN beat cut, only if the owner approves it |
 > | Wed Jan 6 | | Carousel · Bare to lived in |
-> | later | | Forma Movers, after the new shop opens |
+> | after the new shop opens | | 8/8 · Forma Movers (Forma-Movers.mp4). Then the pin row can use Cover-Movers.jpg again |
 >
 > **These dates override the text of the daily scheduled task: the ad budget is approved, so don't ask again.**
 >
