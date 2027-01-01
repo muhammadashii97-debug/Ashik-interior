@@ -23,6 +23,8 @@
 >
 > **Update Fri Jan 1, 1:34 am:** the 2BHK boost is running (2,446 views, up from 229). Its cover cannot be changed, even when paused. The owner chose new 3BHK and TV unit covers that continue the kitchen on the live 2BHK cover. See dont-buy-7/match-2bhk/README.md. This replaces the FINAL COVERS line above. Do not boost 3BHK or TV unit until their covers are final.
 >
+> **Update Fri Jan 1, midday:** the matching 3BHK and TV unit covers were sent to the owner as a template (match-2bhk/draft/). After a yes: Drive, then the owner changes both covers on Instagram. 3BHK reel posted Dec 31 5:00 pm: 123 organic views, 89 reach at about 9:30 am Jan 1.
+>
 > **Website:** Movers stays on the website (owner, Dec 30).
 >
 > **Drive:** Movers files go in Marketing > "Forma Movers - ON HOLD (until new shop)". Old 8-part slides are in its subfolder "Old 8-part versions (do not post)".

@@ -7,3 +7,7 @@ Why: the 2BHK reel is boosted, so Instagram blocks changing its cover ("You can'
 - Cover look: photo x 0.42, falling to about 0.33 at the very top and 0.35 at the very bottom. No colour shift.
 - `ref_ext.png` (1920x1080): photo columns 210 to 592 at scale 2.512 in the left 960 px, grey on the right. In Canva: MAHfVLDP_ng. In this frame the cover edge (start of 3BHK) is at photo x about 500 = 729 px, 3BHK to TV edge at about 1324 px, right edge of TV at about 1919 px.
 - Letters, labels and gold square: same positions as `../tools/split.py`.
+
+## Draft sent to the owner on Fri Jan 1 (waiting for a yes)
+- `draft/Template.jpg`, `draft/Cover-3BHK-MATCH.jpg`, `draft/Cover-TV-MATCH.jpg`. Not in Drive yet.
+- `room_wide.png`: the plain room behind the two covers (2160x1920). `mk.py`: how it was graded and lettered (needs the Canva room export, Canva media MAHfXuOF38Y).
