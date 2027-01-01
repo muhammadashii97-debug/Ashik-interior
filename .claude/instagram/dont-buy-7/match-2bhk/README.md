@@ -8,6 +8,7 @@ Why: the 2BHK reel is boosted, so Instagram blocks changing its cover ("You can'
 - `ref_ext.png` (1920x1080): photo columns 210 to 592 at scale 2.512 in the left 960 px, grey on the right. In Canva: MAHfVLDP_ng. In this frame the cover edge (start of 3BHK) is at photo x about 500 = 729 px, 3BHK to TV edge at about 1324 px, right edge of TV at about 1919 px.
 - Letters, labels and gold square: same positions as `../tools/split.py`.
 
-## Draft sent to the owner on Fri Jan 1 (waiting for a yes)
-- `draft/Template.jpg`, `draft/Cover-3BHK-MATCH.jpg`, `draft/Cover-TV-MATCH.jpg`. Not in Drive yet.
-- `room_wide.png`: the plain room behind the two covers (2160x1920). `mk.py`: how it was graded and lettered (needs the Canva room export, Canva media MAHfXuOF38Y).
+## FINAL (owner approved Fri Jan 1)
+- `Cover-3BHK-FINAL-v2.jpg`, `Cover-TV-FINAL-v2.jpg`, `Grid-Preview-FINAL-v2.jpg`. In Drive, "DON'T BUY - Cover" folder. They go with the live 2BHK cover (`Cover-2BHK.jpg` in Drive), so keep that one.
+- The older Cover-2BHK/3BHK/TV-FINAL and Grid-Preview-FINAL are in Drive "Old covers (do not use)".
+- `room_wide.png`: the plain room behind the two covers (2160x1920). Use it for the Movers cover later. `mk.py`: how it was graded and lettered (needs the Canva room export, media MAHfXuOF38Y).
