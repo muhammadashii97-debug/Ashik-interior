@@ -23,7 +23,7 @@
 >
 > **Update Fri Jan 1, 1:34 am:** the 2BHK boost is running (2,446 views, up from 229). Its cover cannot be changed, even when paused. The owner chose new 3BHK and TV unit covers that continue the kitchen on the live 2BHK cover. See dont-buy-7/match-2bhk/README.md. This replaces the FINAL COVERS line above. Do not boost 3BHK or TV unit until their covers are final.
 >
-> **Update Fri Jan 1, midday:** the matching 3BHK and TV unit covers are APPROVED and in Drive (Cover-3BHK-FINAL-v2, Cover-TV-FINAL-v2). Next: the owner changes both covers on Instagram. Keep the live 2BHK cover. The New Year story is APPROVED and in Drive ("New Year 2027 story" folder), to go up today. 3BHK reel posted Dec 31 5:00 pm: 123 organic views, 89 reach at about 9:30 am Jan 1.
+> **Update Fri Jan 1, midday:** the matching 3BHK and TV unit covers are APPROVED and in Drive (Cover-3BHK-FINAL-v2, Cover-TV-FINAL-v2). Next: the owner changes both covers on Instagram. Keep the live 2BHK cover. The New Year story is APPROVED and in Drive ("New Year 2027 story" folder), to go up today. Later on Jan 1 the owner asked for a joint version with the Forma Studio and FASS Home Furnishing logos (FASS is the owner's other company) and curtains: newyear-2027/Forma-FASS-NewYear-2027.mp4/.jpg, sent, waiting for a yes before Drive. Post this one instead of the earlier one once approved. 3BHK reel posted Dec 31 5:00 pm: 123 organic views, 89 reach at about 9:30 am Jan 1.
 >
 > **Website:** Movers stays on the website (owner, Dec 30).
 >
