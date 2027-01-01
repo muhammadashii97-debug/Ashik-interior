@@ -25,6 +25,8 @@
 >
 > **Update Fri Jan 1, midday:** the matching 3BHK and TV unit covers are APPROVED and in Drive (Cover-3BHK-FINAL-v2, Cover-TV-FINAL-v2). Next: the owner changes both covers on Instagram. Keep the live 2BHK cover. The New Year story is APPROVED and in Drive ("New Year 2027 story" folder), to go up today. Later on Jan 1 the owner asked for a joint version with the Forma Studio and FASS Home Furnishing logos (FASS is the owner's other company) and curtains: newyear-2027/Forma-FASS-NewYear-2027-v2.mp4/.jpg (v2: name is only FORMA STUDIO, no Coimbatore; the cover room with kitchen, sofa and TV unit, curtains added), sent, waiting for a yes before Drive. v1 is not to be used. Post this one instead of the earlier one once approved. 3BHK reel posted Dec 31 5:00 pm: 123 organic views, 89 reach at about 9:30 am Jan 1.
 >
+> **ADS, Fri Jan 1 evening (owner; overrides the ad lines above):** the money meant for the 2BHK profile-visit boost was spent on the old Wardrobe website-visit ad. Owner's figures: Wardrobe went from about 9k to 18k views, 2BHK only about 2k. Cause not confirmed, needs an Ad tools screenshot. From today ONLY the 7-card carousel ad runs, for 7 days: Fri Jan 1 to Thu Jan 7. Owner asked for a check every day (log: carousel-ad-daily-log.md). Ad numbers come from the owner's screenshots. Approved budget on record is ₹200 x 5 days = ₹1,000; 7 days at ₹200 is ₹1,400, actual setting to be confirmed.
+>
 > **Website:** Movers stays on the website (owner, Dec 30).
 >
 > **Drive:** Movers files go in Marketing > "Forma Movers - ON HOLD (until new shop)". Old 8-part slides are in its subfolder "Old 8-part versions (do not post)".
